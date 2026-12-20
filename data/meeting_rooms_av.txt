@@ -1,0 +1,26 @@
+Category: Facilities
+Document Title: Meeting Rooms and Video Conferencing Guide (FAC-MR-303)
+
+1. Room Names and Sizes
+Ganga seats 4 people, Yamuna seats 8, Kaveri seats 16, and the Narmada training hall seats 60.
+
+2. Booking
+Rooms are booked through the calendar. Narmada needs approval from the Admin team using form FAC-MR-07, at least 3 days ahead.
+
+3. No Show Rule
+If nobody joins within 10 minutes, the booking is cancelled automatically.
+
+4. Recurring Meetings
+Recurring bookings can be made for at most 3 months at a time.
+
+5. Video Equipment
+Kaveri and Narmada have a camera bar and ceiling microphones. Press Join on the room touch panel. If the panel shows error AV-12, unplug the panel cable for 10 seconds. If it shows AV-21, the camera firmware is updating and takes about 5 minutes.
+
+6. Whiteboards
+Please photograph and wipe the whiteboard before leaving. Writing left behind may contain confidential information.
+
+7. Food
+Snacks are allowed in Yamuna and Kaveri. Catering for external meetings is ordered 2 days ahead.
+
+8. Support
+For live audio or video problems, call extension 2468 and state the room name.

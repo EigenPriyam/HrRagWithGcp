@@ -1,0 +1,29 @@
+Category: IT Security
+Document Title: System Access Request Procedure (SEC-AC-202)
+
+1. Principle
+People get the least access needed to do their job.
+
+2. Requesting Access
+Raise a ticket of type REQ-ACC in the service portal, naming the system, the role and the business reason. The line manager approves first and the system owner second.
+
+3. Role Codes
+- RO: read only.
+- RW: read and write.
+- ADM: administrator, which also needs security team approval.
+- BRK: break glass emergency access, limited to 60 minutes and reviewed the next day.
+
+4. Turnaround
+Standard requests are completed within 2 working days. Production database access takes up to 5 working days.
+
+5. Review
+System owners review all access every quarter. Accounts unused for 45 days are disabled.
+
+6. Joiners, Movers and Leavers
+Joiners receive the baseline bundle BND-01 with mail, chat and the intranet. When someone changes team, old access is removed within 7 days. Leaver accounts are disabled at 6:00 PM on the last working day.
+
+7. Shared Accounts
+Shared accounts are not allowed. Service accounts must have a named owner and their secrets are stored in the vault.
+
+8. Remote Access to Production
+Production access from outside the office requires the VPN and a hardware security key.

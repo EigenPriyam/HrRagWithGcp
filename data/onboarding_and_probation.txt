@@ -1,0 +1,27 @@
+Policy Category: Onboarding
+Policy Title: Onboarding and Probation Policy (HR-ON-010)
+Effective Date: 1 January 2026
+
+1. Before the First Day
+After accepting the offer, new hires receive a pre-joining kit by email. Documents required on or before the date of joining: government ID proof, address proof, educational certificates, relieving letter from the previous employer, and 2 passport-size photographs. Documents are uploaded with checklist ONB-CHK-01. Background verification starts at joining and is completed within 30 days.
+
+2. First Day
+New employees report to HR at 9:30 AM. They receive a laptop, access card and email account on day one. The baseline access bundle is BND-01. A buddy from the team is assigned for the first 90 days.
+
+3. Orientation Programme
+The 3-day induction covers company values, security awareness, POSH training and tools. Mandatory compliance e-learning modules must be completed within 30 days. The mandatory modules are LMS-SEC101 and LMS-POSH101.
+
+4. Probation Period
+All new employees serve a probation period of 6 months from the date of joining. During probation:
+- Either side can end employment with 15 days of written notice.
+- Employees get 1 day of paid leave per month, and cannot take more than 3 days of leave at a time.
+- Hybrid work is not available.
+
+5. Probation Reviews
+Managers conduct review meetings at 30, 90 and 150 days. Based on the final review, probation is either confirmed, extended by up to 3 months, or the employment is terminated. The review is recorded on form FRM-ON-03 under clause ON-5.2.
+
+6. Confirmation
+A confirmation letter is issued within 7 working days of a successful probation review. After confirmation, the notice period changes to 60 days, and the employee becomes eligible for the full leave and benefits entitlement.
+
+7. Employee Records
+Employees must update address, emergency contacts and bank details in the HR portal within 7 days of any change.

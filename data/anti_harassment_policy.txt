@@ -1,0 +1,34 @@
+Policy Category: Conduct
+Policy Title: Prevention of Sexual Harassment (POSH) Policy (HR-CD-005)
+Effective Date: 1 January 2026
+
+1. Commitment
+Acme Technologies has zero tolerance for sexual harassment. This policy applies to all employees, interns, contractors and visitors, in the office, at client sites, at offsite events and in online communication.
+
+2. What Counts as Sexual Harassment
+It includes unwelcome physical contact, demands or requests for sexual favours, sexually coloured remarks, showing pornography, and any other unwelcome physical, verbal or non-verbal conduct of a sexual nature, including messages and calls.
+
+3. Internal Committee
+The Internal Committee (IC) handles all complaints. It has 5 members: a Presiding Officer who is a senior woman employee, 2 employee members, and 1 external member from an NGO or legal background. At least half of the members are women. Members serve a term of 3 years.
+
+4. How to File a Complaint
+A written complaint can be sent to ic@acme-example.com or handed to any IC member within 3 months of the incident. The written complaint uses form FRM-IC-01. The IC can extend this by another 3 months if there are valid reasons. If the complainant cannot write, the IC helps record it.
+
+5. Inquiry Process
+- The IC acknowledges the complaint within 3 working days.
+- The respondent gets a copy and 10 working days to reply.
+- The inquiry must be completed within 90 days. This limit is clause POSH-5.3.
+- The IC submits its report within 10 days of completing the inquiry.
+- The employer must act on the recommendations within 60 days.
+
+6. Interim Relief
+During the inquiry, the complainant can request a transfer, up to 3 months of leave, or a change in the reporting line. Interim relief is requested on form FRM-IC-03. This leave is in addition to the leave the employee already has.
+
+7. Confidentiality
+The identities of the complainant, respondent and witnesses, and details of the inquiry, are strictly confidential. Disclosure is a punishable offence.
+
+8. Outcomes
+If the allegation is proven, actions include a written apology, warning, withholding of promotion or increment, suspension, or termination. A deliberately false complaint can also lead to action. See clause POSH-8.2.
+
+9. Training
+All employees must complete the POSH awareness training within 30 days of joining, and a refresher every year.

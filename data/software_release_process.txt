@@ -1,0 +1,31 @@
+Category: Engineering
+Document Title: Software Release and Change Management (ENG-REL-501)
+
+1. Release Calendar
+Regular releases go out every second Tuesday. A code freeze starts 2 days before each release.
+
+2. Change Types
+- CHG-STD: standard, pre-approved, low risk change.
+- CHG-NRM: normal change, reviewed by the Change Advisory Board on Mondays.
+- CHG-EMG: emergency change to fix a live outage, approved by the on-call engineering manager and reviewed afterwards.
+
+3. Code Review
+Every pull request needs at least two approvals, and the author cannot approve their own work.
+
+4. Testing Gates
+Unit test coverage must be at least 80 percent. Integration tests and a security scan must pass before deployment.
+
+5. Deployment
+Releases go to 5 percent of users first. If the error rate stays below 1 percent for 30 minutes, the rollout continues.
+
+6. Rollback
+Any engineer may roll back without asking for permission. The runbook is ENG-RB-09.
+
+7. Freeze Periods
+No normal changes are deployed between 20 December and 2 January.
+
+8. Documentation
+Release notes are published within 1 working day.
+
+9. Feature Flags
+Flags older than 90 days must be removed.

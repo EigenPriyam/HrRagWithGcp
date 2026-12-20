@@ -1,0 +1,30 @@
+Policy Category: Contract Staff
+Policy Title: Contractor and Intern Engagement Policy (HR-CW-017)
+Effective Date: 1 January 2026
+
+1. Scope
+This policy covers interns and third party contract workers. It does not apply to full-time employees, whose leave is governed by HR-LV-001.
+
+2. Intern Leave
+Interns get 1 day of paid leave for each completed month, recorded with leave code IL. Unused intern leave lapses at the end of the internship and is never encashed.
+
+3. Contractor Leave
+Contract workers follow the leave terms of their vendor agency. They must still inform their site supervisor before any absence. Clause CW-3.2 makes clear that they are not entitled to company annual, sick or casual leave.
+
+4. Working Hours
+Interns work 8 hours a day. Contractors log hours in the VendorTime portal, and timesheets are approved every Friday.
+
+5. Stipend
+Interns receive a monthly stipend of 25,000 rupees for undergraduate roles and 40,000 rupees for postgraduate roles, paid on the 7th of the following month.
+
+6. Notice
+Either side can end an internship with 7 days of notice. Contractor engagements end according to the statement of work, form FRM-CW-11.
+
+7. Benefits
+Interns are covered by personal accident insurance only. Contractors receive no company insurance, meal subsidy or learning budget.
+
+8. Conversion to Full Time
+An intern with a rating of at least 4 may receive a pre-placement offer, raised on form FRM-CW-03, at least 30 days before the internship ends.
+
+9. Access
+Contractor access badges are valid for 90 days at a time and must be renewed by the sponsoring manager.

@@ -1,0 +1,531 @@
+{
+  "config": {
+    "collection": "hr_eval_c500_o60",
+    "search_type": "hybrid",
+    "top_k": 10,
+    "final_k": 5,
+    "chunk_size": 500,
+    "chunk_overlap": 60,
+    "embedding_model": "jina-embeddings-v2-base-en",
+    "reranker_model": "jina-reranker-v3.5",
+    "generator_model": "vertex/gemini-3.5-flash",
+    "golden_set": "C:/Users/Admin/AppData/Local/Temp/claude/s/086649857502/scratchpad/subset10.json",
+    "judge_model": "vertex/gemini-3.8-flash",
+    "questions": 10
+  },
+  "summary": {
+    "conceptual": {
+      "Correctness": 0.8,
+      "Completeness": 0.75,
+      "Style": 0.95
+    },
+    "overall": {
+      "Correctness": 0.88,
+      "Completeness": 0.86,
+      "Style": 0.98
+    },
+    "identifier": {
+      "Correctness": 1.0,
+      "Completeness": 1.0,
+      "Style": 1.0
+    },
+    "mixed": {
+      "Correctness": 0.867,
+      "Completeness": 0.867,
+      "Style": 1.0
+    }
+  },
+  "per_question": {
+    "CON-01": {
+      "question_type": "conceptual",
+      "answerable": true,
+      "query": "If I don't use up all my vacation this year, can I keep any of it?",
+      "ideal_answer": "Up to 10 unused annual leave days can be carried forward to the next year, and they expire if not used by 31 March.",
+      "answer": "Hello! I'd be happy to help you with your question about vacation days.\n\nYes, you can carry forward up to 10 unused annual leave days to the next year [leave_policy.txt]. However, please keep in mind that any carried-forward leave that is not used by 31 March will expire [leave_policy.txt].\n\nI hope this helps you plan your time off!",
+      "context": [
+        {
+          "source": "leave_policy.txt",
+          "text": "6. Leave Encashment\nOnly annual leave can be encashed, and only at the time of separation. Encashment is calculated on basic salary: (basic salary / 30) x number of unused days. A maximum of 30 days can be encashed. The claim is raised on form FRM-LV-10 under clause LV-6.3.",
+          "retrieval_rank": 5,
+          "rerank_score": 0.1529
+        },
+        {
+          "source": "leave_policy.txt",
+          "text": "2. Annual (Earned) Leave\nEvery full-time employee is entitled to 24 days of paid annual leave per calendar year. Leave accrues at 2 days per completed month of service. Employees who join mid-year receive leave on a pro-rata basis. Annual leave is recorded with leave code AL.\nUp to 10 unused annual leave days can be carried forward to the next year. Carried-forward leave that is not used by 31 March expires.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.0803
+        },
+        {
+          "source": "international_assignment.txt",
+          "text": "Policy Category: Mobility\nPolicy Title: International Assignment and Visa Policy (HR-MB-016)\nEffective Date: 1 April 2026\n\n1. Types of Assignment\nShort term assignments (assignment code STA) last from 1 to 12 months. Long term assignments (assignment code LTA) last from 12 to 36 months. Trips shorter than one month are business travel and fall under HR-FN-008.",
+          "retrieval_rank": 8,
+          "rerank_score": -0.0851
+        },
+        {
+          "source": "leave_policy.txt",
+          "text": "4. Casual Leave\nEmployees receive 6 days of casual leave per year for urgent personal matters. A maximum of 3 casual leave days can be taken at a stretch. Casual leave cannot be combined with annual leave. Casual leave uses leave code CL.\n\n5. Public Holidays\nThe company observes 12 public holidays per year. The holiday list is published on the intranet in December for the following year. Employees may also choose 2 floating holidays from a restricted holiday list.",
+          "retrieval_rank": 3,
+          "rerank_score": -0.123
+        },
+        {
+          "source": "code_of_conduct.txt",
+          "text": "5. Confidentiality\nEmployees must not disclose confidential business information, source code, customer data or financial results to anyone outside the company. This obligation continues for 2 years after leaving the company. Clause CD-5.3 covers this obligation.\n\n6. Use of Company Assets\nCompany laptops, email and internet are for business use. Limited personal use is allowed if it does not affect work or break any law. Company systems may be monitored for security purposes.",
+          "retrieval_rank": 4,
+          "rerank_score": -0.138
+        }
+      ],
+      "scores": {
+        "Correctness": 1.0,
+        "Completeness": 1.0,
+        "Style": 1.0
+      },
+      "judge_reasons": {
+        "Correctness": "All factual claims made in the actual output directly match the expected output, correctly stating that up to 10 unused days can be carried forward and must be used by 31 March before expiring.",
+        "Completeness": "The response addresses all key points from the expected output, explicitly stating that up to 10 unused annual leave days can be carried forward to the next year and that any carried-forward leave will expire if not used by 31 March.",
+        "Style": "The response has an exceptionally warm, welcoming, and professional tone, opening with a friendly greeting and directly answering the employee's specific question in plain, accessible language. It avoids bureaucratic jargon and concludes on an encouraging, supportive note, perfectly embodying a helpful HR colleague."
+      }
+    },
+    "CON-05": {
+      "question_type": "conceptual",
+      "answerable": true,
+      "query": "A supplier sent me an expensive present. Am I allowed to keep it?",
+      "ideal_answer": "Gifts worth more than 2,500 rupees from vendors or clients may not be accepted and must be reported to the Compliance team within 7 days.",
+      "answer": "Hello! Thanks for reaching out about this, it's always good to check on these things.\n\nYou must not accept any gifts worth more than 2,500 rupees from vendors or clients, and cash or cash equivalents must never be accepted [code_of_conduct.txt]. If the gift is valued above this limit, you must report it to the Compliance team within 7 days and declare it on form FRM-GFT-02 under clause CD-4.2 [code_of_conduct.txt].\n\nHope you have a wonderful rest of your day!",
+      "context": [
+        {
+          "source": "code_of_conduct.txt",
+          "text": "4. Gifts and Hospitality\nEmployees may not accept gifts worth more than 2,500 rupees from vendors or clients. Any gift above this limit must be reported to the Compliance team within 7 days. Cash or cash equivalents must never be accepted. Gifts are declared on form FRM-GFT-02 under clause CD-4.2.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.1922
+        },
+        {
+          "source": "code_of_conduct.txt",
+          "text": "3. Conflict of Interest\nEmployees must disclose any outside business interest, directorship or financial stake in a supplier, competitor or customer to HR within 15 days. The disclosure form is FRM-COI-01. Working for a competitor, even part-time, is not permitted.",
+          "retrieval_rank": 2,
+          "rerank_score": -0.0628
+        },
+        {
+          "source": "procurement_policy.txt",
+          "text": "6. Invoices\nVendors send invoices to ap@acme-example.com quoting the PO number. Payment terms are 45 days from a valid invoice.\n\n7. Receiving Goods\nThe requester confirms delivery by raising a goods receipt note, code GRN, within 3 working days.\n\n8. Splitting Orders\nSplitting one purchase into several to stay under an approval limit is prohibited.\n\n9. Vendor Review\nCritical vendors are reviewed every year for performance, security and financial health.",
+          "retrieval_rank": 5,
+          "rerank_score": -0.104
+        },
+        {
+          "source": "procurement_policy.txt",
+          "text": "Category: Procurement\nDocument Title: Purchasing and Vendor Management Policy (FIN-PR-401)\n\n1. When This Applies\nUse this process for any purchase of goods or services made on behalf of the company. Travel bookings follow the travel policy instead.\n\n2. Purchase Request\nEvery purchase starts with form PR-REQ-01. A purchase order number beginning with PO must be issued before the vendor starts work.",
+          "retrieval_rank": 8,
+          "rerank_score": -0.1054
+        },
+        {
+          "source": "code_of_conduct.txt",
+          "text": "5. Confidentiality\nEmployees must not disclose confidential business information, source code, customer data or financial results to anyone outside the company. This obligation continues for 2 years after leaving the company. Clause CD-5.3 covers this obligation.\n\n6. Use of Company Assets\nCompany laptops, email and internet are for business use. Limited personal use is allowed if it does not affect work or break any law. Company systems may be monitored for security purposes.",
+          "retrieval_rank": 4,
+          "rerank_score": -0.1252
+        }
+      ],
+      "scores": {
+        "Correctness": 1.0,
+        "Completeness": 1.0,
+        "Style": 1.0
+      },
+      "judge_reasons": {
+        "Correctness": "The response accurately covers all factual claims from the expected output, correctly stating the 2,500 rupee limit for gifts from vendors/clients and the 7-day reporting requirement to Compliance. The additional details provided do not contradict the expected output.",
+        "Completeness": "The actual output covers all key points from the expected output: it states that gifts exceeding 2,500 rupees from vendors or clients cannot be accepted and that gifts valued above this threshold must be reported to the Compliance team within 7 days.",
+        "Style": "The response sounds exactly like a friendly, helpful HR colleague. It opens and closes warmly, addresses the employee naturally, provides a clear and direct answer to the question, and seamlessly integrates the required form and clause references without sounding robotic or bureaucratic."
+      }
+    },
+    "CON-06": {
+      "question_type": "conceptual",
+      "answerable": true,
+      "query": "Someone at work keeps making unwanted sexual comments to me. How long do I have to report it?",
+      "ideal_answer": "A written complaint must reach the Internal Committee within 3 months of the incident, and this can be extended by another 3 months for valid reasons.",
+      "answer": "I am so sorry to hear that you are experiencing this. \n\nThe policy documents do not say. \n\nHowever, please know that Acme Technologies has zero tolerance for sexual harassment, which includes unwelcome sexually coloured remarks [anti_harassment_policy.txt]. Once a complaint is made, the IC acknowledges the complaint within 3 working days, and the inquiry must be completed within 90 days under clause POSH-5.3 [anti_harassment_policy.txt]. Additionally, you are protected from retaliation, as nobody may be treated worse for raising a concern honestly, and clause GR-6.2 treats retaliation as serious misconduct [grievance_redressal.txt].\n\nPlease let me know if you would like to talk more.",
+      "context": [
+        {
+          "source": "anti_harassment_policy.txt",
+          "text": "5. Inquiry Process\n- The IC acknowledges the complaint within 3 working days.\n- The respondent gets a copy and 10 working days to reply.\n- The inquiry must be completed within 90 days. This limit is clause POSH-5.3.\n- The IC submits its report within 10 days of completing the inquiry.\n- The employer must act on the recommendations within 60 days.",
+          "retrieval_rank": 5,
+          "rerank_score": 0.2721
+        },
+        {
+          "source": "anti_harassment_policy.txt",
+          "text": "2. What Counts as Sexual Harassment\nIt includes unwelcome physical contact, demands or requests for sexual favours, sexually coloured remarks, showing pornography, and any other unwelcome physical, verbal or non-verbal conduct of a sexual nature, including messages and calls.",
+          "retrieval_rank": 4,
+          "rerank_score": 0.1026
+        },
+        {
+          "source": "anti_harassment_policy.txt",
+          "text": "Policy Category: Conduct\nPolicy Title: Prevention of Sexual Harassment (POSH) Policy (HR-CD-005)\nEffective Date: 1 January 2026\n\n1. Commitment\nAcme Technologies has zero tolerance for sexual harassment. This policy applies to all employees, interns, contractors and visitors, in the office, at client sites, at offsite events and in online communication.",
+          "retrieval_rank": 3,
+          "rerank_score": 0.0338
+        },
+        {
+          "source": "grievance_redressal.txt",
+          "text": "6. Protection Against Retaliation\nNobody may be treated worse for raising a concern honestly. Clause GR-6.2 treats retaliation as serious misconduct.\n\n7. Anonymous Concerns\nAnonymous concerns can be raised on the SpeakUp portal. Each one gets a tracking number beginning with SPK so that the person can follow progress without revealing who they are.\n\n8. Records\nGrievance files are kept for 5 years and are visible only to the HR team handling the case.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.0219
+        },
+        {
+          "source": "employee_data_privacy.txt",
+          "text": "7. Breach Notification\nAnyone who suspects personal data has been exposed must report it to privacy@acme-example.com within 4 hours of noticing it. The Data Protection Officer informs affected employees within 72 hours.\n\n8. Monitoring\nCCTV footage is stored for 30 days. System logs are stored for 180 days. Personal messaging apps on personal phones are never monitored.",
+          "retrieval_rank": 9,
+          "rerank_score": -0.0582
+        }
+      ],
+      "scores": {
+        "Correctness": 0.2,
+        "Completeness": 0.0,
+        "Style": 0.8
+      },
+      "judge_reasons": {
+        "Correctness": "The actual output states that the policy documents do not specify a reporting timeframe, which directly contradicts the expected output establishing that complaints must be submitted within 3 months (extendable by another 3 months).",
+        "Completeness": "The actual output fails to cover any of the key points from the expected output, stating that the documents do not say rather than providing the 3-month reporting window to the Internal Committee or the possible 3-month extension.",
+        "Style": "The response is empathetic, supportive, and direct in addressing the employee's concern while maintaining a professional tone. It offers reassurance and clearly answers the question, though using the unexplained abbreviation 'IC' slightly detracts from plain language."
+      }
+    },
+    "CON-09": {
+      "question_type": "conceptual",
+      "answerable": true,
+      "query": "How long after quitting will I get the money the company still owes me?",
+      "ideal_answer": "Full and final settlement is paid within 45 days of the last working day.",
+      "answer": "Hi there! I'd be happy to help you with this information as you plan your transition.\n\nYour full and final settlement will be paid to you within 45 days of your last working day [exit_and_resignation.txt].\n\nPlease let me know if you need anything else!",
+      "context": [
+        {
+          "source": "relocation_transfer.txt",
+          "text": "7. Repayment\nIf the employee resigns within 12 months of a company paid relocation, the settling-in allowance and moving costs are recovered pro-rata from the final settlement.\n\n8. Family Support\nThe company helps with school admission enquiries and offers a 2 session orientation about the new city.",
+          "retrieval_rank": 2,
+          "rerank_score": 0.0786
+        },
+        {
+          "source": "exit_and_resignation.txt",
+          "text": "7. Full and Final Settlement\nFull and final settlement includes salary until the last working day, leave encashment, and gratuity if eligible, less any recoveries. It is paid within 45 days of the last working day. The settlement statement is form FNF-09.\n\n8. Documents Issued\nRelieving letter and experience letter are issued within 7 working days after the clearance is complete. The relieving letter is withheld if the employee has not served the notice period or has unreturned assets.",
+          "retrieval_rank": 6,
+          "rerank_score": -0.0491
+        },
+        {
+          "source": "code_of_conduct.txt",
+          "text": "5. Confidentiality\nEmployees must not disclose confidential business information, source code, customer data or financial results to anyone outside the company. This obligation continues for 2 years after leaving the company. Clause CD-5.3 covers this obligation.\n\n6. Use of Company Assets\nCompany laptops, email and internet are for business use. Limited personal use is allowed if it does not affect work or break any law. Company systems may be monitored for security purposes.",
+          "retrieval_rank": 4,
+          "rerank_score": -0.0623
+        },
+        {
+          "source": "international_assignment.txt",
+          "text": "6. Tax\nTax equalisation under clause MB-6.2 ensures that the employee pays no more tax than they would have paid at home.\n\n7. Return\nRepatriation planning starts 6 months before the assignment ends. The company pays the return flight and moving of up to 500 kilograms of personal goods.\n\n8. Service Commitment\nLong term assignees agree to stay with the company for 12 months after returning.",
+          "retrieval_rank": 3,
+          "rerank_score": -0.11
+        },
+        {
+          "source": "employee_data_privacy.txt",
+          "text": "5. Retention\nPayroll records are kept for 8 years after exit. Unsuccessful candidate applications are deleted after 6 months. Medical records are kept for 3 years after exit.\n\n6. Sharing With Third Parties\nData is shared with insurers, the payroll processor and background verification agencies only under a signed data processing agreement.",
+          "retrieval_rank": 8,
+          "rerank_score": -0.1178
+        }
+      ],
+      "scores": {
+        "Correctness": 1.0,
+        "Completeness": 1.0,
+        "Style": 1.0
+      },
+      "judge_reasons": {
+        "Correctness": "The response accurately states that the full and final settlement will be paid within 45 days of the last working day, which completely matches the expected output without any contradictions or factual errors.",
+        "Completeness": "The actual output addresses all key points from the expected output, stating that the full and final settlement will be paid within 45 days of the last working day.",
+        "Style": "The response is warm, direct, and conversational, greeting the employee naturally and providing a clear, plain-language answer without unnecessary filler or stiff policy jargon."
+      }
+    },
+    "ID-02": {
+      "question_type": "identifier",
+      "answerable": true,
+      "query": "What is FRM-LV-01?",
+      "ideal_answer": "FRM-LV-01 is the form for annual leave of more than 5 consecutive working days.",
+      "answer": "Hello! I would be happy to help you with your question.\n\nForm FRM-LV-01 is the form you must use when applying for annual leave of more than 5 consecutive working days [leave_policy.txt]. \n\nHope you have a wonderful day!",
+      "context": [
+        {
+          "source": "leave_policy.txt",
+          "text": "Annual leave of more than 5 consecutive working days must be applied for at least 14 days in advance and approved by the reporting manager. Use form FRM-LV-01 for such long leave.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.5104
+        },
+        {
+          "source": "leave_policy.txt",
+          "text": "6. Leave Encashment\nOnly annual leave can be encashed, and only at the time of separation. Encashment is calculated on basic salary: (basic salary / 30) x number of unused days. A maximum of 30 days can be encashed. The claim is raised on form FRM-LV-10 under clause LV-6.3.",
+          "retrieval_rank": 3,
+          "rerank_score": -0.0261
+        },
+        {
+          "source": "leave_policy.txt",
+          "text": "3. Sick Leave\nEmployees receive 12 days of paid sick leave per year. Sick leave cannot be carried forward and cannot be encashed. The leave code for sick leave is SL.\nA medical certificate from a registered practitioner is mandatory if sick leave exceeds 2 consecutive working days. Upload it with form FRM-LV-02.\nEmployees must inform their manager before 10:00 AM on the first day of absence.",
+          "retrieval_rank": 7,
+          "rerank_score": -0.0497
+        },
+        {
+          "source": "leave_policy.txt",
+          "text": "7. Unpaid Leave\nLeave without pay may be granted for up to 90 days in the entire career with the company, for reasons such as higher studies or a family emergency. It requires approval from the department head and HR. Apply using form FRM-LV-07; the payroll code is LWP.\n\n8. How to Apply\nAll leave requests must be submitted through the HR portal under \"My Leave\". Approval or rejection is communicated within 2 working days.",
+          "retrieval_rank": 5,
+          "rerank_score": -0.0682
+        },
+        {
+          "source": "workplace_health_safety.txt",
+          "text": "3. First Aid\nEach floor has two trained first aiders, identified by green lanyards. The first aid room is on the ground floor next to reception. The emergency extension is 5555.\n\n4. Reporting Incidents\nEvery injury or near miss is logged on form FRM-HS-01 within 24 hours. Serious incidents are investigated within 5 working days under clause HS-4.3.",
+          "retrieval_rank": 2,
+          "rerank_score": -0.0733
+        }
+      ],
+      "scores": {
+        "Correctness": 1.0,
+        "Completeness": 1.0,
+        "Style": 1.0
+      },
+      "judge_reasons": {
+        "Correctness": "All factual claims in the actual output are completely accurate and fully consistent with the expected output, correctly identifying FRM-LV-01 as the form used for annual leave of more than 5 consecutive working days.",
+        "Completeness": "The response accurately covers all key points from the expected output, correctly identifying FRM-LV-01 as the form required when applying for annual leave exceeding 5 consecutive working days.",
+        "Style": "The response is warm, friendly, and courteous, opening with a pleasant greeting and closing warmly. It answers the narrow question directly and plainly without unnecessary jargon or stiff phrasing, perfectly embodying a helpful HR colleague."
+      }
+    },
+    "ID-07": {
+      "question_type": "identifier",
+      "answerable": true,
+      "query": "What is GTL-3320?",
+      "ideal_answer": "GTL-3320 is the policy number of the group term life insurance.",
+      "answer": "Hi there! I would be glad to help you with your question.\n\nGTL-3320 is the policy number for your Group Term Life Insurance life cover [benefits_and_insurance.txt]. Under this policy, you are covered for 3 times your annual fixed pay, which is paid to your nominee (declared on form FRM-BN-07) in the event of death while in service [benefits_and_insurance.txt].\n\nPlease let me know if you have any other questions!",
+      "context": [
+        {
+          "source": "benefits_and_insurance.txt",
+          "text": "3. Group Term Life Insurance\nEvery employee is covered for 3 times annual fixed pay, paid to the nominee in the event of death while in service. The life cover policy number is GTL-3320, and the nominee is declared on form FRM-BN-07.\n\n4. Personal Accident Cover\nAccidental death or permanent total disability is covered up to 10 lakh rupees. The accident policy number is GPA-5146.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.5195
+        },
+        {
+          "source": "software_release_process.txt",
+          "text": "Category: Engineering\nDocument Title: Software Release and Change Management (ENG-REL-501)\n\n1. Release Calendar\nRegular releases go out every second Tuesday. A code freeze starts 2 days before each release.\n\n2. Change Types\n- CHG-STD: standard, pre-approved, low risk change.\n- CHG-NRM: normal change, reviewed by the Change Advisory Board on Mondays.\n- CHG-EMG: emergency change to fix a live outage, approved by the on-call engineering manager and reviewed afterwards.",
+          "retrieval_rank": 5,
+          "rerank_score": -0.0769
+        },
+        {
+          "source": "expense_reimbursement.txt",
+          "text": "Policy Category: Finance\nPolicy Title: Travel and Expense Reimbursement Policy (HR-FN-008)\nEffective Date: 1 April 2026\n\n1. Scope\nThis policy covers business travel, accommodation, meals and other work-related expenses incurred by employees.\n\n2. Pre-Approval\nAll business travel must be approved by the reporting manager before booking. International travel needs additional approval from the department head and Finance. Travel is requested on form FRM-EXP-01.",
+          "retrieval_rank": 8,
+          "rerank_score": -0.1006
+        },
+        {
+          "source": "facilities_services.txt",
+          "text": "Category: Facilities\nDocument Title: Office Facilities Services Guide (FAC-GD-301)\n\n1. Office Hours\nThe building is open from 7:00 AM to 10:00 PM on weekdays. Weekend entry needs a pass requested on form FAC-WKD-01 by Friday noon.\n\n2. Raising a Facilities Ticket\nUse the FixIt portal. Category codes are HVAC for temperature, ELEC for power, PLMB for plumbing and FURN for furniture.",
+          "retrieval_rank": 4,
+          "rerank_score": -0.1016
+        },
+        {
+          "source": "it_device_policy.txt",
+          "text": "Category: IT Support\nDocument Title: Laptop and Device Policy (IT-POL-102)\n\n1. Standard Devices\nNew joiners receive laptop model L14 for business roles or P16 for engineering roles. Designers may request the M3 workstation.\n\n2. Refresh Cycle\nLaptops are replaced every 4 years. Early replacement needs a ticket of type REQ-HW with a diagnosis from the service desk.\n\n3. Monitors and Accessories\nOne external monitor, a headset and a mouse can be requested from stores on form ITF-ACC-02.",
+          "retrieval_rank": 7,
+          "rerank_score": -0.1103
+        }
+      ],
+      "scores": {
+        "Correctness": 1.0,
+        "Completeness": 1.0,
+        "Style": 1.0
+      },
+      "judge_reasons": {
+        "Correctness": "The response accurately identifies GTL-3320 as the policy number for the Group Term Life Insurance, fully aligning with the expected output without introducing any contradictions.",
+        "Completeness": "The actual output addresses all key points from the expected output by identifying GTL-3320 as the policy number for the Group Term Life Insurance.",
+        "Style": "The response adopts an exceptionally warm, friendly, and professional tone, greeting the employee naturally and offering further assistance. It answers the narrow question directly and explains the policy in plain, accessible language with appropriate form references."
+      }
+    },
+    "ID-12": {
+      "question_type": "identifier",
+      "answerable": true,
+      "query": "Define tier T1.",
+      "ideal_answer": "Tier T1 covers internal business systems such as payroll, with a recovery time of 8 hours and maximum data loss of 1 hour.",
+      "answer": "Hello! I'd be happy to help you with that.\n\nTier T1 refers to internal business systems, such as payroll [backup_disaster_recovery.txt]. For these systems, the recovery time is 8 hours, the maximum allowed data loss is 1 hour [backup_disaster_recovery.txt], and restore testing is conducted every quarter [backup_disaster_recovery.txt].\n\nHope this helps!",
+      "context": [
+        {
+          "source": "backup_disaster_recovery.txt",
+          "text": "Category: Engineering\nDocument Title: Backup and Disaster Recovery Plan (ENG-DR-502)\n\n1. Objectives\nEach system belongs to a recovery tier that sets how fast it must come back and how much data may be lost.\n\n2. Tiers\n- Tier T0: customer facing services. Recovery time 1 hour, maximum data loss 5 minutes.\n- Tier T1: internal business systems such as payroll. Recovery time 8 hours, maximum data loss 1 hour.\n- Tier T2: everything else. Recovery time 72 hours, maximum data loss 24 hours.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.4544
+        },
+        {
+          "source": "backup_disaster_recovery.txt",
+          "text": "3. Backup Schedule\nDatabases are backed up in full every night and incrementally every 15 minutes. Daily backups are kept for 35 days and monthly backups for 1 year.\n\n4. Location\nA second copy of every backup is stored in a different cloud region and cannot be changed or deleted for 30 days.\n\n5. Restore Testing\nT0 restores are tested every month, T1 every quarter and T2 once a year.",
+          "retrieval_rank": 4,
+          "rerank_score": -0.0723
+        },
+        {
+          "source": "security_incident_response.txt",
+          "text": "3. Severity Levels\n- SEV-1: active breach or customer data exposed. Response starts within 15 minutes and leadership is told within 1 hour.\n- SEV-2: confirmed compromise of one system or account. Response starts within 1 hour.\n- SEV-3: suspicious activity without confirmed harm. Response within 8 hours.\n- SEV-4: policy violation with no security impact. Reviewed within 5 working days.",
+          "retrieval_rank": 3,
+          "rerank_score": -0.0928
+        },
+        {
+          "source": "expense_reimbursement.txt",
+          "text": "3. Air and Rail Travel\n- Domestic flights: economy class. Book at least 7 days in advance.\n- International flights: economy class for flights below 6 hours; premium economy for flights above 6 hours, for grade L5 and above.\n- Rail: AC 2-tier or equivalent.\nAll travel must be booked through the company travel desk. Cabin upgrades for grade L5 and above follow clause FN-3.2.",
+          "retrieval_rank": 2,
+          "rerank_score": -0.1051
+        },
+        {
+          "source": "grievance_redressal.txt",
+          "text": "4. Escalation - Level 2\nAn employee who is not satisfied with the Level 1 outcome can escalate using form FRM-GR-02 within 7 working days. The Grievance Committee, chaired by the department head, gives a decision within 15 working days.\n\n5. Final Appeal - Level 3\nThe final appeal goes to the Chief People Officer using form FRM-GR-03. The decision, given within 21 working days, is binding.",
+          "retrieval_rank": 8,
+          "rerank_score": -0.1111
+        }
+      ],
+      "scores": {
+        "Correctness": 1.0,
+        "Completeness": 1.0,
+        "Style": 1.0
+      },
+      "judge_reasons": {
+        "Correctness": "The response accurately covers all factual details from the expected output, correctly defining Tier T1 as internal business systems like payroll with an 8-hour recovery time and a 1-hour maximum data loss. The additional detail regarding quarterly restore testing does not contradict the expected output.",
+        "Completeness": "The actual output covers all key points mentioned in the expected output: defining Tier T1 as internal business systems such as payroll, stating a recovery time of 8 hours, and noting a maximum data loss of 1 hour. The addition of restore testing frequency is not penalized per the instructions.",
+        "Style": "The response perfectly embodies a friendly HR colleague with a warm, welcoming greeting and closing. It explains technical parameters in plain, accessible language (avoiding unexplained acronyms like RTO or RPO) and directly answers the narrow prompt in a concise, conversational manner."
+      }
+    },
+    "MIX-03": {
+      "question_type": "mixed",
+      "answerable": true,
+      "query": "I want to file FRM-GR-01 about unfair treatment. How soon after the event must I do it?",
+      "ideal_answer": "Under clause GR-3.1 the grievance must be filed within 30 days of the event.",
+      "answer": "I am so sorry to hear that you are experiencing unfair treatment, and I want to make sure you get the support you need.\n\nAccording to Clause GR-3.1, you must file form FRM-GR-01 within 30 days of the event [grievance_redressal.txt].\n\nPlease take care, and let me know if you need anything else.",
+      "context": [
+        {
+          "source": "grievance_redressal.txt",
+          "text": "2. Informal Resolution\nEmployees are encouraged to first raise the concern directly with the person involved or with their reporting manager. The manager should respond within 5 working days.\n\n3. Formal Grievance - Level 1\nIf the informal route does not work, the employee files form FRM-GR-01 with the HR Business Partner. The HR Business Partner acknowledges it within 2 working days and resolves it within 10 working days. Clause GR-3.1 requires the filing to happen within 30 days of the event.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.5463
+        },
+        {
+          "source": "anti_harassment_policy.txt",
+          "text": "4. How to File a Complaint\nA written complaint can be sent to ic@acme-example.com or handed to any IC member within 3 months of the incident. The written complaint uses form FRM-IC-01. The IC can extend this by another 3 months if there are valid reasons. If the complainant cannot write, the IC helps record it.",
+          "retrieval_rank": 5,
+          "rerank_score": -0.0176
+        },
+        {
+          "source": "grievance_redressal.txt",
+          "text": "4. Escalation - Level 2\nAn employee who is not satisfied with the Level 1 outcome can escalate using form FRM-GR-02 within 7 working days. The Grievance Committee, chaired by the department head, gives a decision within 15 working days.\n\n5. Final Appeal - Level 3\nThe final appeal goes to the Chief People Officer using form FRM-GR-03. The decision, given within 21 working days, is binding.",
+          "retrieval_rank": 3,
+          "rerank_score": -0.0461
+        },
+        {
+          "source": "benefits_and_insurance.txt",
+          "text": "2. Cashless Hospitalisation\nCashless treatment is available at network hospitals. The insurance card is sent to the registered email within 15 days of joining. For non-network hospitals, claims must be filed within 30 days of discharge. Reimbursement claims use form FRM-BN-05.",
+          "retrieval_rank": 4,
+          "rerank_score": -0.0793
+        },
+        {
+          "source": "exit_and_resignation.txt",
+          "text": "7. Full and Final Settlement\nFull and final settlement includes salary until the last working day, leave encashment, and gratuity if eligible, less any recoveries. It is paid within 45 days of the last working day. The settlement statement is form FNF-09.\n\n8. Documents Issued\nRelieving letter and experience letter are issued within 7 working days after the clearance is complete. The relieving letter is withheld if the employee has not served the notice period or has unreturned assets.",
+          "retrieval_rank": 8,
+          "rerank_score": -0.1024
+        }
+      ],
+      "scores": {
+        "Correctness": 1.0,
+        "Completeness": 1.0,
+        "Style": 1.0
+      },
+      "judge_reasons": {
+        "Correctness": "The actual output directly and accurately matches the expected output by stating that under Clause GR-3.1, the form must be filed within 30 days of the event. The additional polite phrasing does not introduce any factual contradictions.",
+        "Completeness": "The response covers all key points from the expected output, correctly identifying Clause GR-3.1 and stating that the filing must occur within 30 days of the event.",
+        "Style": "The response has an exceptionally warm, supportive, and empathetic tone that perfectly embodies a helpful HR colleague. It directly answers the narrow question with the required form and clause details, while avoiding stiff or bureaucratic phrasing."
+      }
+    },
+    "MIX-08": {
+      "question_type": "mixed",
+      "answerable": true,
+      "query": "I need BRK access to fix something urgently. How long does it last and is it checked afterwards?",
+      "ideal_answer": "BRK break glass access is limited to 60 minutes and is reviewed the next day.",
+      "answer": "Hello! I would be happy to help you with your question about emergency access.\n\nYour BRK (break glass emergency) access is limited to 60 minutes and will be reviewed the next day [access_management.txt].\n\nI hope this helps you get everything sorted out quickly!",
+      "context": [
+        {
+          "source": "access_management.txt",
+          "text": "3. Role Codes\n- RO: read only.\n- RW: read and write.\n- ADM: administrator, which also needs security team approval.\n- BRK: break glass emergency access, limited to 60 minutes and reviewed the next day.\n\n4. Turnaround\nStandard requests are completed within 2 working days. Production database access takes up to 5 working days.\n\n5. Review\nSystem owners review all access every quarter. Accounts unused for 45 days are disabled.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.5253
+        },
+        {
+          "source": "software_release_process.txt",
+          "text": "Category: Engineering\nDocument Title: Software Release and Change Management (ENG-REL-501)\n\n1. Release Calendar\nRegular releases go out every second Tuesday. A code freeze starts 2 days before each release.\n\n2. Change Types\n- CHG-STD: standard, pre-approved, low risk change.\n- CHG-NRM: normal change, reviewed by the Change Advisory Board on Mondays.\n- CHG-EMG: emergency change to fix a live outage, approved by the on-call engineering manager and reviewed afterwards.",
+          "retrieval_rank": 3,
+          "rerank_score": -0.0207
+        },
+        {
+          "source": "it_error_codes.txt",
+          "text": "LIC-404: A software licence is missing. Raise a REQ-SW ticket with the product name and cost centre.\n\nIf none of these fixes work, call the service desk on extension 4357 and quote the error code. Priority 1 issues, where a person cannot work at all, are picked up within 30 minutes. Priority 3 issues are answered within 2 working days.",
+          "retrieval_rank": 8,
+          "rerank_score": -0.0382
+        },
+        {
+          "source": "it_device_policy.txt",
+          "text": "7. Software Installation\nEmployees do not have administrator rights. Temporary admin access is requested with ticket type REQ-ADM and lasts 4 hours.\n\n8. USB Storage\nUSB storage devices are blocked by default. An exception is valid for 14 days.\n\n9. Return\nDevices are returned to the IT stores counter, which issues receipt ITF-RET-01.",
+          "retrieval_rank": 6,
+          "rerank_score": -0.0886
+        },
+        {
+          "source": "international_assignment.txt",
+          "text": "Policy Category: Mobility\nPolicy Title: International Assignment and Visa Policy (HR-MB-016)\nEffective Date: 1 April 2026\n\n1. Types of Assignment\nShort term assignments (assignment code STA) last from 1 to 12 months. Long term assignments (assignment code LTA) last from 12 to 36 months. Trips shorter than one month are business travel and fall under HR-FN-008.",
+          "retrieval_rank": 7,
+          "rerank_score": -0.0944
+        }
+      ],
+      "scores": {
+        "Correctness": 1.0,
+        "Completeness": 1.0,
+        "Style": 1.0
+      },
+      "judge_reasons": {
+        "Correctness": "All factual claims in the actual output match the expected output accurately, confirming that BRK access lasts for 60 minutes and is reviewed the next day with no contradictions.",
+        "Completeness": "The response accurately covers all key points from the expected output, stating that BRK access is limited to 60 minutes and that it will be reviewed the following day.",
+        "Style": "The response is exceptionally warm, friendly, and direct, perfectly embodying the tone of a helpful HR colleague. It addresses the employee naturally, clarifies the BRK acronym in plain language, and directly answers both parts of the urgent inquiry with an encouraging closing."
+      }
+    },
+    "MIX-10": {
+      "question_type": "mixed",
+      "answerable": true,
+      "query": "I was hurt while working. What leave does WIL give me, and which form logs the accident?",
+      "ideal_answer": "WIL is paid injury leave for up to 90 days on a doctor's certificate and does not reduce sick leave. The injury is logged on form FRM-HS-01 within 24 hours.",
+      "answer": "I am so sorry to hear that you were hurt while working. \n\nIf you are hurt while doing company work, you receive paid injury leave under leave code WIL for up to 90 days on a doctor's certificate, and this does not reduce your sick leave [workplace_health_safety.txt]. As for which form logs the accident, the policy documents do not say.\n\nWishing you a very speedy recovery.",
+      "context": [
+        {
+          "source": "workplace_health_safety.txt",
+          "text": "5. Ergonomics\nEmployees can request an ergonomic assessment using form FRM-HS-08. Recommended chairs or keyboards are supplied within 15 working days.\n\n6. Work Related Injury Leave\nAn employee hurt while doing company work receives paid injury leave, leave code WIL, for up to 90 days on a doctor's certificate. It does not reduce sick leave.\n\n7. Pandemic and Illness\nAnyone with a contagious illness must stay home. Managers cannot insist on office attendance in that case.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.5062
+        },
+        {
+          "source": "leave_policy.txt",
+          "text": "3. Sick Leave\nEmployees receive 12 days of paid sick leave per year. Sick leave cannot be carried forward and cannot be encashed. The leave code for sick leave is SL.\nA medical certificate from a registered practitioner is mandatory if sick leave exceeds 2 consecutive working days. Upload it with form FRM-LV-02.\nEmployees must inform their manager before 10:00 AM on the first day of absence.",
+          "retrieval_rank": 5,
+          "rerank_score": -0.0727
+        },
+        {
+          "source": "leave_policy.txt",
+          "text": "6. Leave Encashment\nOnly annual leave can be encashed, and only at the time of separation. Encashment is calculated on basic salary: (basic salary / 30) x number of unused days. A maximum of 30 days can be encashed. The claim is raised on form FRM-LV-10 under clause LV-6.3.",
+          "retrieval_rank": 9,
+          "rerank_score": -0.0773
+        },
+        {
+          "source": "grievance_redressal.txt",
+          "text": "4. Escalation - Level 2\nAn employee who is not satisfied with the Level 1 outcome can escalate using form FRM-GR-02 within 7 working days. The Grievance Committee, chaired by the department head, gives a decision within 15 working days.\n\n5. Final Appeal - Level 3\nThe final appeal goes to the Chief People Officer using form FRM-GR-03. The decision, given within 21 working days, is binding.",
+          "retrieval_rank": 6,
+          "rerank_score": -0.1017
+        },
+        {
+          "source": "exit_and_resignation.txt",
+          "text": "3. Leave During Notice Period\nEmployees cannot take more than 5 days of leave during the notice period. Leave beyond this is treated as unpaid and extends the last working day.\n\n4. Knowledge Transfer\nEmployees must hand over work, documents and access to the nominated successor during the notice period. A handover document must be signed off by the manager. The handover document is form FRM-SEP-05.",
+          "retrieval_rank": 4,
+          "rerank_score": -0.1018
+        }
+      ],
+      "scores": {
+        "Correctness": 0.6,
+        "Completeness": 0.6,
+        "Style": 1.0
+      },
+      "judge_reasons": {
+        "Correctness": "The response accurately details the WIL leave conditions, correctly noting that it is paid injury leave for up to 90 days requiring a doctor's certificate and does not reduce sick leave. However, it contains an inaccuracy by claiming the policy documents do not specify which form logs the accident, contradicting the expected output which specifies form FRM-HS-01.",
+        "Completeness": "The response thoroughly covers the key details regarding WIL (paid injury leave for up to 90 days with a doctor's certificate without reducing sick leave), but omits the key point identifying form FRM-HS-01 and the 24-hour logging requirement.",
+        "Style": "The reply strikes an ideal balance between empathy and clarity, opening with genuine concern for the employee's injury, answering the specific questions directly in plain and accessible language, and closing with a warm, supportive well-wish. It sounds exactly like a caring, professional HR colleague."
+      }
+    }
+  },
+  "errors": []
+}

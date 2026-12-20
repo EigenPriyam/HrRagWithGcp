@@ -1,0 +1,31 @@
+Policy Category: Compensation
+Policy Title: Compensation and Payroll Policy (HR-CB-006)
+Effective Date: 1 April 2026
+
+1. Salary Structure
+Monthly salary consists of Basic (40 percent of fixed pay), House Rent Allowance (50 percent of basic), Special Allowance, and employer Provident Fund contribution. Fixed pay is expressed as Cost to Company (CTC) per year. The salary components carry pay codes BAS, HRA, SPA and PFE.
+
+2. Pay Cycle
+Salaries are credited on the last working day of each month. If the last day is a bank holiday, salary is credited on the previous working day. Payslips are available on the HR portal by the 3rd of the next month. A payslip correction is requested on form FRM-PAY-01.
+
+3. Annual Increment Cycle
+The appraisal and increment cycle runs from April to March. Increments are effective from 1 April and are communicated by 30 April. The typical increment range for a "Meets Expectations" rating is 6 to 8 percent. Employees rated "Exceeds Expectations" typically receive 10 to 15 percent.
+Employees who joined after 1 October are not eligible for that year's increment cycle.
+
+4. Variable Pay and Bonus
+Eligible employees receive an annual performance bonus of up to 10 percent of fixed pay, paid in June. The bonus appears on the payslip as pay code APB. The bonus depends on both company and individual performance. Employees on a notice period at the time of payout are not eligible.
+
+5. Overtime and Compensatory Off
+Employees in grades L1 to L3 who work on a weekly off or public holiday receive a compensatory off, to be availed within 60 days. Overtime is not paid in cash. Employees at L4 and above are not eligible for compensatory off. Comp off uses leave code CO and form FRM-CO-04.
+
+6. Provident Fund
+The company and employee each contribute 12 percent of basic salary to the Provident Fund. Employees can opt for additional voluntary contributions.
+
+7. Tax Deducted at Source
+TDS is deducted monthly as per the applicable income tax rules. Employees must submit investment declarations by 15 January and proofs by 28 February. Declarations are filed on form FRM-TAX-06. Missing the deadline may lead to higher tax deduction in the last months of the year.
+
+8. Salary Advance
+Confirmed employees can request a salary advance of up to 1 month of net salary, recovered in up to 3 equal monthly instalments. Only one advance per year is allowed. Apply on form FRM-ADV-08.
+
+9. Referral Bonus
+Employees who refer a candidate who is hired receive 30,000 rupees, paid after the referred employee completes 6 months with the company. Referrals are registered on form FRM-REF-09.

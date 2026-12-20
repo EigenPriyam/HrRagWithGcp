@@ -1,0 +1,37 @@
+Policy Category: Separation
+Policy Title: Resignation, Notice Period and Exit Policy (HR-SP-011)
+Effective Date: 1 January 2026
+
+1. Resignation
+Employees must submit their resignation in writing to their manager, with a copy to HR through the HR portal. The resignation is accepted within 5 working days. The resignation form is FRM-SEP-01.
+
+2. Notice Period
+- Confirmed employees: 60 days
+- Employees on probation: 15 days
+- Senior managers (grade L7 and above): 90 days
+The notice period can be bought out by paying the basic salary for the unserved days, with approval from the department head. A buyout is requested on form FRM-SEP-03 under clause SP-2.4.
+Employees may request early release. It is approved only if the knowledge transfer is complete and the manager agrees.
+
+3. Leave During Notice Period
+Employees cannot take more than 5 days of leave during the notice period. Leave beyond this is treated as unpaid and extends the last working day.
+
+4. Knowledge Transfer
+Employees must hand over work, documents and access to the nominated successor during the notice period. A handover document must be signed off by the manager. The handover document is form FRM-SEP-05.
+
+5. Exit Interview
+HR conducts an exit interview in the last week. Feedback is confidential and used to improve the workplace.
+
+6. Clearance
+Before the last day, employees must return the laptop, access card and any other company assets and obtain no-dues clearance from IT, Finance, Admin and the manager. The no-dues clearance form is FRM-SEP-07.
+
+7. Full and Final Settlement
+Full and final settlement includes salary until the last working day, leave encashment, and gratuity if eligible, less any recoveries. It is paid within 45 days of the last working day. The settlement statement is form FNF-09.
+
+8. Documents Issued
+Relieving letter and experience letter are issued within 7 working days after the clearance is complete. The relieving letter is withheld if the employee has not served the notice period or has unreturned assets.
+
+9. Termination for Misconduct
+Employment may be terminated without notice for serious misconduct such as fraud, theft, harassment, or breach of confidentiality, after an inquiry.
+
+10. Rehire
+Former employees who left in good standing are eligible for rehire after 6 months. This is clause SP-10.1.

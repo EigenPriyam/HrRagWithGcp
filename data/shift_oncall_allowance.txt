@@ -1,0 +1,29 @@
+Policy Category: Compensation
+Policy Title: Shift Work and On-Call Allowance Policy (HR-SH-020)
+Effective Date: 1 April 2026
+
+1. Scope
+This policy applies to support, operations and engineering staff who work rotating shifts or carry an on-call pager.
+
+2. Shift Codes
+- S1: morning shift, 6:00 AM to 3:00 PM, no allowance.
+- S2: evening shift, 1:00 PM to 10:00 PM, allowance of 350 rupees per shift.
+- S3: night shift, 9:00 PM to 6:00 AM, allowance of 700 rupees per shift.
+
+3. On-Call Duty
+Primary on-call (duty code OC-P) pays 1,500 rupees per weekday and 3,000 rupees per weekend day. Secondary on-call (duty code OC-S) pays half of these amounts.
+
+4. Response Expectations
+The primary person acknowledges an alert within 15 minutes. If there is no acknowledgement, the alert moves to the secondary person.
+
+5. Rest Rules
+Clause SH-5.1 requires at least 11 hours of rest between two shifts. Nobody may be scheduled for more than 6 consecutive night shifts.
+
+6. Claims
+Allowances are claimed on form FRM-SH-03 by the 3rd of the following month and paid with that month's salary.
+
+7. Swaps
+Shift swaps need the approval of the shift lead at least 24 hours in advance.
+
+8. Health Support
+Night shift workers receive a free health check-up every year, whatever their age, and cab pickup and drop for every night shift.

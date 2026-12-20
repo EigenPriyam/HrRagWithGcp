@@ -1,0 +1,26 @@
+Category: IT Support
+Document Title: Common IT Error Codes and Fixes (IT-KB-101)
+
+This article lists error codes employees see most often and what to do about them.
+
+VPN-4031: The VPN certificate has expired. Open the Company Portal app, choose Renew Certificate, then restart the laptop.
+
+VPN-4013: The VPN rejects the login because the device clock is wrong. Turn on automatic time and date and try again.
+
+AUTH-2201: The account is locked after 5 failed password attempts. It unlocks by itself after 30 minutes, or the service desk can unlock it at once.
+
+AUTH-2210: The multi-factor authentication device is not recognised. Register the new phone using ticket type REQ-MFA.
+
+MAIL-507: The mailbox is full. The limit is 50 GB. Archive older messages or empty the deleted items folder.
+
+PRN-118: The print job is held in the queue. Tap your access card on any printer to release it. Held jobs are removed after 12 hours.
+
+DSK-009: Disk encryption is paused. Keep the laptop plugged in and connected to the office network until the status shows Protected.
+
+WIFI-33: The device is on the guest network. Forget that network and join AcmeSecure.
+
+SYNC-771: Cloud drive sync has stopped because a file path is longer than 260 characters. Shorten the folder names.
+
+LIC-404: A software licence is missing. Raise a REQ-SW ticket with the product name and cost centre.
+
+If none of these fixes work, call the service desk on extension 4357 and quote the error code. Priority 1 issues, where a person cannot work at all, are picked up within 30 minutes. Priority 3 issues are answered within 2 working days.

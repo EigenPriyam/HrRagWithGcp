@@ -1,0 +1,26 @@
+Category: Facilities
+Document Title: Office Facilities Services Guide (FAC-GD-301)
+
+1. Office Hours
+The building is open from 7:00 AM to 10:00 PM on weekdays. Weekend entry needs a pass requested on form FAC-WKD-01 by Friday noon.
+
+2. Raising a Facilities Ticket
+Use the FixIt portal. Category codes are HVAC for temperature, ELEC for power, PLMB for plumbing and FURN for furniture.
+
+3. Response Times
+Power failures are attended within 30 minutes. Air conditioning complaints are attended within 4 hours. Furniture requests are completed within 5 working days.
+
+4. Desks and Lockers
+Desks are booked a day ahead in the SeatFinder app. A booking is released if nobody checks in by 11:00 AM. Lockers are assigned for 12 months.
+
+5. Parking
+Car parking is allotted by monthly draw. Two-wheeler parking is free and open to all. Electric vehicle chargers on level B2 can be used for up to 3 hours at a time.
+
+6. Pantry
+The pantry on each floor is cleaned three times a day. Items left in the fridge are cleared every Friday evening.
+
+7. Courier and Mail
+Personal parcels may be received at the mailroom but must be collected within 2 working days.
+
+8. Housekeeping
+Report spills or hygiene issues to the floor supervisor or through the FixIt portal with code HKPG.

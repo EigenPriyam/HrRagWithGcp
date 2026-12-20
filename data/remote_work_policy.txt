@@ -1,0 +1,28 @@
+Policy Category: Work Arrangements
+Policy Title: Hybrid and Remote Work Policy (HR-WA-003)
+Effective Date: 1 March 2026
+
+1. Hybrid Model
+Acme Technologies follows a hybrid model. Employees are expected to work from the office at least 3 days per week. Tuesday, Wednesday and Thursday are the anchor days when all team members should be in the office. This is clause WA-1.2.
+
+2. Eligibility
+Employees who have completed their probation period are eligible for hybrid work. Employees on probation must work from the office 5 days a week, unless their manager approves an exception in writing.
+Roles that need physical presence, such as facilities, reception and hardware lab staff, are not eligible for remote work.
+
+3. Fully Remote Work
+Fully remote arrangements are approved only for specific roles, and require approval from the VP of the department and the HR Business Partner. They are reviewed every 6 months. The request form is FRM-RW-02.
+
+4. Work From Anywhere
+Employees may work from a location other than their home city for up to 20 working days per year, with manager approval. Working from another country is not allowed under this policy because of tax and legal compliance. Work from anywhere days are requested on form FRM-RW-05 with attendance code WFA.
+
+5. Core Hours and Availability
+Core hours are 11:00 AM to 4:00 PM local time. Employees must be reachable on chat and video during core hours. Meetings should be scheduled within core hours.
+
+6. Home Office Allowance
+Eligible employees receive a one-time home office setup allowance of 15,000 rupees for a desk, chair or monitor. A monthly internet reimbursement of up to 1,000 rupees is provided on submission of the bill. Claim the setup allowance on form FRM-RW-08.
+
+7. Equipment and Security
+Company laptops must be used for all work. Employees must connect through the company VPN when accessing internal systems from outside the office, and must not use public Wi-Fi without VPN. This is mandatory under clause WA-7.4.
+
+8. Termination of Arrangement
+Management may withdraw remote work privileges with 30 days of notice if performance, security or collaboration needs are not met.

@@ -10,9 +10,8 @@ service-account*.json
 # Personal runbooks (contain project IDs / billing account) — see README instead
 commands-*.md
 
-# Data and outputs
-data/
-results/
+.deepeval/
+/plans
 
 # Python / tooling
 .venv/

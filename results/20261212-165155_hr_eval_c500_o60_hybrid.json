@@ -1,0 +1,54 @@
+{
+  "config": {
+    "collection": "hr_eval_c500_o60",
+    "search_type": "hybrid",
+    "rerank": "no",
+    "top_k": 5,
+    "chunk_size": 500,
+    "chunk_overlap": 60,
+    "embedding_model": "jina-embeddings-v2-base-en",
+    "judge_model": "gpt-4o-mini",
+    "golden_set": "src_eval\\goldens\\retriever_goldens.json",
+    "questions": 3
+  },
+  "summary": {
+    "overall": {
+      "hit_rate": 1.0,
+      "mrr": 0.667,
+      "evidence_recall": 1.0,
+      "Contextual Recall": 1.0,
+      "Contextual Precision": 0.667
+    },
+    "conceptual": {
+      "hit_rate": 1.0,
+      "mrr": 0.667,
+      "evidence_recall": 1.0,
+      "Contextual Recall": 1.0,
+      "Contextual Precision": 0.667
+    }
+  },
+  "per_question": {
+    "CON-01": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "evidence_recall": 1.0,
+      "Contextual Recall": 1.0,
+      "Contextual Precision": 1.0
+    },
+    "CON-02": {
+      "hit_rate": 1.0,
+      "mrr": 0.5,
+      "evidence_recall": 1.0,
+      "Contextual Recall": 1.0,
+      "Contextual Precision": 0.5
+    },
+    "CON-03": {
+      "hit_rate": 1.0,
+      "mrr": 0.5,
+      "evidence_recall": 1.0,
+      "Contextual Recall": 1.0,
+      "Contextual Precision": 0.5
+    }
+  },
+  "errors": []
+}

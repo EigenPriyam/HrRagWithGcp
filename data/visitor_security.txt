@@ -1,0 +1,29 @@
+Category: Facilities
+Document Title: Visitor and Physical Security Procedure (FAC-SEC-302)
+
+1. Pre-Registration
+Hosts register visitors in the GuestPass system at least 24 hours before the visit.
+
+2. Badge Colours
+Red badges are for visitors who must be escorted at all times. Yellow badges are for vendors working in a fixed area. Blue badges are for auditors.
+
+3. Arrival
+Visitors show a government photo ID at reception, sign the confidentiality acknowledgement FAC-NDA-01, and wait for their host.
+
+4. Restricted Zones
+The server room and the finance records room are restricted zones. Entry is logged and limited to people on the approved list, form FAC-ZN-04.
+
+5. Lost Access Card
+Tell the security desk immediately. The card is blocked, and a replacement costs 300 rupees.
+
+6. Tailgating
+Never hold the door for someone without a badge. Ask them politely to go to reception.
+
+7. Children and Pets
+Children may visit only on announced family days. Pets are not allowed, apart from service animals.
+
+8. Equipment Leaving the Building
+Any equipment other than your own laptop needs a gate pass, form FAC-GP-09, signed by the asset owner.
+
+9. Visitor Records
+Visitor logs are retained for 90 days.

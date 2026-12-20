@@ -1,0 +1,27 @@
+Policy Category: Employee Relations
+Policy Title: Grievance Redressal Policy (HR-GR-013)
+Effective Date: 1 January 2026
+
+1. Scope
+This policy covers workplace concerns such as unfair treatment, workload disputes, role changes and conflicts with a manager. Complaints of sexual harassment are not handled here; they go to the Internal Committee under HR-CD-005.
+
+2. Informal Resolution
+Employees are encouraged to first raise the concern directly with the person involved or with their reporting manager. The manager should respond within 5 working days.
+
+3. Formal Grievance - Level 1
+If the informal route does not work, the employee files form FRM-GR-01 with the HR Business Partner. The HR Business Partner acknowledges it within 2 working days and resolves it within 10 working days. Clause GR-3.1 requires the filing to happen within 30 days of the event.
+
+4. Escalation - Level 2
+An employee who is not satisfied with the Level 1 outcome can escalate using form FRM-GR-02 within 7 working days. The Grievance Committee, chaired by the department head, gives a decision within 15 working days.
+
+5. Final Appeal - Level 3
+The final appeal goes to the Chief People Officer using form FRM-GR-03. The decision, given within 21 working days, is binding.
+
+6. Protection Against Retaliation
+Nobody may be treated worse for raising a concern honestly. Clause GR-6.2 treats retaliation as serious misconduct.
+
+7. Anonymous Concerns
+Anonymous concerns can be raised on the SpeakUp portal. Each one gets a tracking number beginning with SPK so that the person can follow progress without revealing who they are.
+
+8. Records
+Grievance files are kept for 5 years and are visible only to the HR team handling the case.

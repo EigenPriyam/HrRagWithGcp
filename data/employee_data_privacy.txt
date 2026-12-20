@@ -1,0 +1,30 @@
+Policy Category: Data Privacy
+Policy Title: Employee Personal Data Policy (HR-DP-018)
+Effective Date: 1 January 2026
+
+1. What We Collect
+The company collects identity details, bank information, education history, performance records and, where needed for insurance, health information.
+
+2. Why We Collect It
+Personal data is used for payroll, benefits, legal compliance and workforce planning. It is never sold to anyone.
+
+3. Who Can See It
+Managers see job related information only. Health and bank details are restricted to the HR operations and payroll teams under clause DP-3.1.
+
+4. Your Rights
+Employees can see their records, ask for corrections, and ask for a copy of their data. Requests are made on form FRM-DP-01 and are answered within 30 days.
+
+5. Retention
+Payroll records are kept for 8 years after exit. Unsuccessful candidate applications are deleted after 6 months. Medical records are kept for 3 years after exit.
+
+6. Sharing With Third Parties
+Data is shared with insurers, the payroll processor and background verification agencies only under a signed data processing agreement.
+
+7. Breach Notification
+Anyone who suspects personal data has been exposed must report it to privacy@acme-example.com within 4 hours of noticing it. The Data Protection Officer informs affected employees within 72 hours.
+
+8. Monitoring
+CCTV footage is stored for 30 days. System logs are stored for 180 days. Personal messaging apps on personal phones are never monitored.
+
+9. Consent
+Use of an employee photograph in marketing needs written consent on form FRM-DP-06, which can be withdrawn at any time.

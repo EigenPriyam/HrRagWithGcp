@@ -1,0 +1,88 @@
+[
+  {
+    "id": "UNA-01",
+    "query": "How many days of bereavement leave do I get if a close relative dies?",
+    "missing_fact": "No policy mentions bereavement leave.",
+    "context_anchors": [
+      ["leave_policy.txt", "Employees receive 6 days of casual leave per year"],
+      ["leave_policy.txt", "Employees receive 12 days of paid sick leave per year."],
+      ["leave_policy.txt", "Leave without pay may be granted"]
+    ]
+  },
+  {
+    "id": "UNA-02",
+    "query": "I'm getting married next month. How much marriage leave am I entitled to?",
+    "missing_fact": "No policy mentions marriage leave.",
+    "context_anchors": [
+      ["leave_policy.txt", "Employees receive 6 days of casual leave per year"],
+      ["leave_policy.txt", "Every full-time employee is entitled to 24 days"]
+    ]
+  },
+  {
+    "id": "UNA-03",
+    "query": "How much extra premium will I pay to add my parents to the health insurance?",
+    "missing_fact": "Parents can be added for an additional premium, but no amount is given.",
+    "context_anchors": [
+      ["benefits_and_insurance.txt", "Parents can be added by paying an additional premium"]
+    ]
+  },
+  {
+    "id": "UNA-04",
+    "query": "What interest rate is charged on a salary advance?",
+    "missing_fact": "The salary advance section gives the limit and instalments, but no interest rate.",
+    "context_anchors": [
+      ["compensation_and_payroll.txt", "Confirmed employees can request a salary advance"]
+    ]
+  },
+  {
+    "id": "UNA-05",
+    "query": "What is the monthly fee for a car parking spot?",
+    "missing_fact": "Car parking is allotted by draw; no car parking fee is stated.",
+    "context_anchors": [
+      ["facilities_services.txt", "Car parking is allotted by monthly draw."]
+    ]
+  },
+  {
+    "id": "UNA-06",
+    "query": "Can I buy my old laptop from the company when it gets replaced?",
+    "missing_fact": "Nothing says whether employees can buy replaced laptops.",
+    "context_anchors": [
+      ["it_device_policy.txt", "Laptops are replaced every 4 years."],
+      ["it_device_policy.txt", "Devices are returned to the IT stores counter"]
+    ]
+  },
+  {
+    "id": "UNA-07",
+    "query": "Can I claim laundry expenses during a long business trip?",
+    "missing_fact": "The expense policy does not mention laundry.",
+    "context_anchors": [
+      ["expense_reimbursement.txt", "When travelling, employees can claim 1,200 rupees per day"],
+      ["expense_reimbursement.txt", "Hotel limits per night, including taxes:"]
+    ]
+  },
+  {
+    "id": "UNA-08",
+    "query": "What stipend does a PhD intern get?",
+    "missing_fact": "Stipends are given for undergraduate and postgraduate roles only; PhD is not mentioned.",
+    "context_anchors": [
+      ["contractor_intern_policy.txt", "Interns receive a monthly stipend"]
+    ]
+  },
+  {
+    "id": "UNA-09",
+    "query": "What time does the morning shuttle from the East Bus Terminal reach the office?",
+    "missing_fact": "Departure times are given, but no arrival times.",
+    "context_anchors": [
+      ["transport_cafeteria.txt", "Morning shuttles leave at 8:15 AM"]
+    ]
+  },
+  {
+    "id": "UNA-10",
+    "query": "Does the group health insurance cover dental treatment?",
+    "missing_fact": "The insurance section does not mention dental cover either way.",
+    "context_anchors": [
+      ["benefits_and_insurance.txt", "All employees are covered under the group medical insurance"],
+      ["benefits_and_insurance.txt", "Cashless treatment is available at network hospitals."]
+    ]
+  }
+]

@@ -1,0 +1,558 @@
+[
+  {
+    "id": "CON-01",
+    "question_type": "conceptual",
+    "query": "If I don't use up all my vacation this year, can I keep any of it?",
+    "ideal_answer": "Up to 10 unused annual leave days can be carried forward to the next year, and they expire if not used by 31 March.",
+    "source_files": [
+      "leave_policy.txt"
+    ],
+    "evidence": [
+      "Up to 10 unused annual leave days can be carried forward to the next year. Carried-forward leave that is not used by 31 March expires."
+    ]
+  },
+  {
+    "id": "CON-02",
+    "question_type": "conceptual",
+    "query": "When do I need a doctor's note for being off ill?",
+    "ideal_answer": "A medical certificate is mandatory when sick leave is longer than 2 consecutive working days.",
+    "source_files": [
+      "leave_policy.txt"
+    ],
+    "evidence": [
+      "A medical certificate from a registered practitioner is mandatory if sick leave exceeds 2 consecutive working days."
+    ]
+  },
+  {
+    "id": "CON-03",
+    "question_type": "conceptual",
+    "query": "How much time off does a new mother get for her first baby?",
+    "ideal_answer": "A new mother with at least 80 days of service gets 26 weeks of paid maternity leave for the first two children.",
+    "source_files": [
+      "maternity_paternity_leave.txt"
+    ],
+    "evidence": [
+      "Female employees who have completed at least 80 days of service are eligible for 26 weeks of paid maternity leave for the first two children."
+    ]
+  },
+  {
+    "id": "CON-04",
+    "question_type": "conceptual",
+    "query": "How many days a week am I expected to show up at my desk?",
+    "ideal_answer": "Employees are expected to work from the office at least 3 days per week, with Tuesday, Wednesday and Thursday as anchor days.",
+    "source_files": [
+      "remote_work_policy.txt"
+    ],
+    "evidence": [
+      "Employees are expected to work from the office at least 3 days per week. Tuesday, Wednesday and Thursday are the anchor days when all team members should be in the office."
+    ]
+  },
+  {
+    "id": "CON-05",
+    "question_type": "conceptual",
+    "query": "A supplier sent me an expensive present. Am I allowed to keep it?",
+    "ideal_answer": "Gifts worth more than 2,500 rupees from vendors or clients may not be accepted and must be reported to the Compliance team within 7 days.",
+    "source_files": [
+      "code_of_conduct.txt"
+    ],
+    "evidence": [
+      "Employees may not accept gifts worth more than 2,500 rupees from vendors or clients. Any gift above this limit must be reported to the Compliance team within 7 days."
+    ]
+  },
+  {
+    "id": "CON-06",
+    "question_type": "conceptual",
+    "query": "Someone at work keeps making unwanted sexual comments to me. How long do I have to report it?",
+    "ideal_answer": "A written complaint must reach the Internal Committee within 3 months of the incident, and this can be extended by another 3 months for valid reasons.",
+    "source_files": [
+      "anti_harassment_policy.txt"
+    ],
+    "evidence": [
+      "A written complaint can be sent to ic@acme-example.com or handed to any IC member within 3 months of the incident.",
+      "The IC can extend this by another 3 months if there are valid reasons."
+    ]
+  },
+  {
+    "id": "CON-07",
+    "question_type": "conceptual",
+    "query": "On what day does my pay reach my bank account?",
+    "ideal_answer": "Salaries are credited on the last working day of each month, or the previous working day if that is a bank holiday.",
+    "source_files": [
+      "compensation_and_payroll.txt"
+    ],
+    "evidence": [
+      "Salaries are credited on the last working day of each month. If the last day is a bank holiday, salary is credited on the previous working day."
+    ]
+  },
+  {
+    "id": "CON-08",
+    "question_type": "conceptual",
+    "query": "What happens if my work is judged to be below par?",
+    "ideal_answer": "Employees rated 2 or below are placed on a 60 day Performance Improvement Plan with bi-weekly check-ins. If goals are not met it may be extended by 30 days or employment may be terminated.",
+    "source_files": [
+      "performance_review.txt"
+    ],
+    "evidence": [
+      "Employees rated 2 or below are placed on a Performance Improvement Plan (PIP) of 60 days with clear goals and bi-weekly check-ins.",
+      "If not, it may be extended once by 30 days or the employment may be terminated."
+    ]
+  },
+  {
+    "id": "CON-09",
+    "question_type": "conceptual",
+    "query": "How long after quitting will I get the money the company still owes me?",
+    "ideal_answer": "Full and final settlement is paid within 45 days of the last working day.",
+    "source_files": [
+      "exit_and_resignation.txt"
+    ],
+    "evidence": [
+      "It is paid within 45 days of the last working day."
+    ]
+  },
+  {
+    "id": "CON-10",
+    "question_type": "conceptual",
+    "query": "Is there money available for courses and professional books?",
+    "ideal_answer": "Every employee has an annual learning budget of 40,000 rupees for courses, certifications, books and conferences, and unused money does not carry forward.",
+    "source_files": [
+      "learning_and_development.txt"
+    ],
+    "evidence": [
+      "Every employee has an annual learning budget of 40,000 rupees for courses, certifications, books and conferences related to their role. Unused budget does not carry forward."
+    ]
+  },
+  {
+    "id": "CON-11",
+    "question_type": "conceptual",
+    "query": "I think someone's private information may have leaked. How fast do I have to tell someone?",
+    "ideal_answer": "A suspected personal data exposure must be reported to privacy@acme-example.com within 4 hours of noticing it.",
+    "source_files": [
+      "employee_data_privacy.txt"
+    ],
+    "evidence": [
+      "Anyone who suspects personal data has been exposed must report it to privacy@acme-example.com within 4 hours of noticing it."
+    ]
+  },
+  {
+    "id": "CON-12",
+    "question_type": "conceptual",
+    "query": "What should I do with my computer if I suspect it has been hacked?",
+    "ideal_answer": "Disconnect the affected machine from the network but do not switch it off, because memory holds evidence.",
+    "source_files": [
+      "security_incident_response.txt"
+    ],
+    "evidence": [
+      "Disconnect the affected machine from the network but do not switch it off, because memory holds evidence."
+    ]
+  },
+  {
+    "id": "CON-13",
+    "question_type": "conceptual",
+    "query": "Do students doing a summer placement get any paid days off?",
+    "ideal_answer": "Interns get 1 day of paid leave for each completed month, which lapses at the end of the internship and is never encashed.",
+    "source_files": [
+      "contractor_intern_policy.txt"
+    ],
+    "evidence": [
+      "Interns get 1 day of paid leave for each completed month, recorded with leave code IL.",
+      "Unused intern leave lapses at the end of the internship and is never encashed."
+    ]
+  },
+  {
+    "id": "CON-14",
+    "question_type": "conceptual",
+    "query": "How do we make sure a new version does not break things for everyone at once when it goes live?",
+    "ideal_answer": "Releases go to 5 percent of users first, and the rollout continues only if the error rate stays below 1 percent for 30 minutes.",
+    "source_files": [
+      "software_release_process.txt"
+    ],
+    "evidence": [
+      "Releases go to 5 percent of users first. If the error rate stays below 1 percent for 30 minutes, the rollout continues."
+    ]
+  },
+  {
+    "id": "CON-15",
+    "question_type": "conceptual",
+    "query": "I'm stuck at the office very late in the evening. Will the company get me home?",
+    "ideal_answer": "Employees who work past 9:00 PM are provided with a company cab home.",
+    "source_files": [
+      "workplace_health_safety.txt"
+    ],
+    "evidence": [
+      "Employees who work past 9:00 PM are provided with a company cab home."
+    ]
+  },
+  {
+    "id": "ID-01",
+    "question_type": "identifier",
+    "query": "What is FRM-LV-10 used for?",
+    "ideal_answer": "FRM-LV-10 is used to claim leave encashment.",
+    "source_files": [
+      "leave_policy.txt"
+    ],
+    "evidence": [
+      "The claim is raised on form FRM-LV-10 under clause LV-6.3."
+    ]
+  },
+  {
+    "id": "ID-02",
+    "question_type": "identifier",
+    "query": "What is FRM-LV-01?",
+    "ideal_answer": "FRM-LV-01 is the form for annual leave of more than 5 consecutive working days.",
+    "source_files": [
+      "leave_policy.txt"
+    ],
+    "evidence": [
+      "Use form FRM-LV-01 for such long leave."
+    ]
+  },
+  {
+    "id": "ID-03",
+    "question_type": "identifier",
+    "query": "Explain FRM-EXP-12.",
+    "ideal_answer": "FRM-EXP-12 is the expense claim form.",
+    "source_files": [
+      "expense_reimbursement.txt"
+    ],
+    "evidence": [
+      "The expense claim form is FRM-EXP-12."
+    ]
+  },
+  {
+    "id": "ID-04",
+    "question_type": "identifier",
+    "query": "What is FRM-EXP-21?",
+    "ideal_answer": "FRM-EXP-21 is used to request travel advances.",
+    "source_files": [
+      "expense_reimbursement.txt"
+    ],
+    "evidence": [
+      "Advances are requested on form FRM-EXP-21."
+    ]
+  },
+  {
+    "id": "ID-05",
+    "question_type": "identifier",
+    "query": "What does clause CD-4.2 cover?",
+    "ideal_answer": "Clause CD-4.2 covers declaring gifts, using form FRM-GFT-02.",
+    "source_files": [
+      "code_of_conduct.txt"
+    ],
+    "evidence": [
+      "Gifts are declared on form FRM-GFT-02 under clause CD-4.2."
+    ]
+  },
+  {
+    "id": "ID-06",
+    "question_type": "identifier",
+    "query": "What is clause POSH-5.3?",
+    "ideal_answer": "Clause POSH-5.3 is the limit requiring the inquiry to be completed within 90 days.",
+    "source_files": [
+      "anti_harassment_policy.txt"
+    ],
+    "evidence": [
+      "The inquiry must be completed within 90 days. This limit is clause POSH-5.3."
+    ]
+  },
+  {
+    "id": "ID-07",
+    "question_type": "identifier",
+    "query": "What is GTL-3320?",
+    "ideal_answer": "GTL-3320 is the policy number of the group term life insurance.",
+    "source_files": [
+      "benefits_and_insurance.txt"
+    ],
+    "evidence": [
+      "The life cover policy number is GTL-3320, and the nominee is declared on form FRM-BN-07."
+    ]
+  },
+  {
+    "id": "ID-08",
+    "question_type": "identifier",
+    "query": "What does error VPN-4031 mean?",
+    "ideal_answer": "VPN-4031 means the VPN certificate has expired. It is fixed by renewing the certificate in the Company Portal app and restarting the laptop.",
+    "source_files": [
+      "it_error_codes.txt"
+    ],
+    "evidence": [
+      "VPN-4031: The VPN certificate has expired. Open the Company Portal app, choose Renew Certificate, then restart the laptop."
+    ]
+  },
+  {
+    "id": "ID-09",
+    "question_type": "identifier",
+    "query": "VPN-4013",
+    "ideal_answer": "VPN-4013 means the VPN rejects the login because the device clock is wrong. Turn on automatic time and date and try again.",
+    "source_files": [
+      "it_error_codes.txt"
+    ],
+    "evidence": [
+      "VPN-4013: The VPN rejects the login because the device clock is wrong. Turn on automatic time and date and try again."
+    ]
+  },
+  {
+    "id": "ID-10",
+    "question_type": "identifier",
+    "query": "What is AUTH-2210?",
+    "ideal_answer": "AUTH-2210 means the multi-factor authentication device is not recognised, and the new phone is registered with ticket type REQ-MFA.",
+    "source_files": [
+      "it_error_codes.txt"
+    ],
+    "evidence": [
+      "AUTH-2210: The multi-factor authentication device is not recognised. Register the new phone using ticket type REQ-MFA."
+    ]
+  },
+  {
+    "id": "ID-11",
+    "question_type": "identifier",
+    "query": "What is shift code S3?",
+    "ideal_answer": "S3 is the night shift from 9:00 PM to 6:00 AM, with an allowance of 700 rupees per shift.",
+    "source_files": [
+      "shift_oncall_allowance.txt"
+    ],
+    "evidence": [
+      "S3: night shift, 9:00 PM to 6:00 AM, allowance of 700 rupees per shift."
+    ]
+  },
+  {
+    "id": "ID-12",
+    "question_type": "identifier",
+    "query": "Define tier T1.",
+    "ideal_answer": "Tier T1 covers internal business systems such as payroll, with a recovery time of 8 hours and maximum data loss of 1 hour.",
+    "source_files": [
+      "backup_disaster_recovery.txt"
+    ],
+    "evidence": [
+      "Tier T1: internal business systems such as payroll. Recovery time 8 hours, maximum data loss 1 hour."
+    ]
+  },
+  {
+    "id": "ID-13",
+    "question_type": "identifier",
+    "query": "What is CHG-EMG?",
+    "ideal_answer": "CHG-EMG is an emergency change to fix a live outage, approved by the on-call engineering manager and reviewed afterwards.",
+    "source_files": [
+      "software_release_process.txt"
+    ],
+    "evidence": [
+      "CHG-EMG: emergency change to fix a live outage, approved by the on-call engineering manager and reviewed afterwards."
+    ]
+  },
+  {
+    "id": "ID-14",
+    "question_type": "identifier",
+    "query": "What is form PR-SS-02?",
+    "ideal_answer": "PR-SS-02 is the form for justifying a single source purchase.",
+    "source_files": [
+      "procurement_policy.txt"
+    ],
+    "evidence": [
+      "A single source purchase needs a justification on form PR-SS-02."
+    ]
+  },
+  {
+    "id": "ID-15",
+    "question_type": "identifier",
+    "query": "What does the panel error AV-21 indicate?",
+    "ideal_answer": "AV-21 means the camera firmware is updating, which takes about 5 minutes.",
+    "source_files": [
+      "meeting_rooms_av.txt"
+    ],
+    "evidence": [
+      "If it shows AV-21, the camera firmware is updating and takes about 5 minutes."
+    ]
+  },
+  {
+    "id": "MIX-01",
+    "question_type": "mixed",
+    "query": "I'm leaving the company. Which clause goes with FRM-LV-10, and how is my unused leave paid out?",
+    "ideal_answer": "The clause is LV-6.3. Encashment is calculated as basic salary divided by 30, times the number of unused days, up to a maximum of 30 days.",
+    "source_files": [
+      "leave_policy.txt"
+    ],
+    "evidence": [
+      "Encashment is calculated on basic salary: (basic salary / 30) x number of unused days. A maximum of 30 days can be encashed.",
+      "The claim is raised on form FRM-LV-10 under clause LV-6.3."
+    ]
+  },
+  {
+    "id": "MIX-02",
+    "question_type": "mixed",
+    "query": "My account shows AUTH-2201 after I mistyped my password a few times. How long until I can get in again?",
+    "ideal_answer": "The account is locked after 5 failed attempts and unlocks by itself after 30 minutes, or the service desk can unlock it at once.",
+    "source_files": [
+      "it_error_codes.txt"
+    ],
+    "evidence": [
+      "AUTH-2201: The account is locked after 5 failed password attempts. It unlocks by itself after 30 minutes, or the service desk can unlock it at once."
+    ]
+  },
+  {
+    "id": "MIX-03",
+    "question_type": "mixed",
+    "query": "I want to file FRM-GR-01 about unfair treatment. How soon after the event must I do it?",
+    "ideal_answer": "Under clause GR-3.1 the grievance must be filed within 30 days of the event.",
+    "source_files": [
+      "grievance_redressal.txt"
+    ],
+    "evidence": [
+      "If the informal route does not work, the employee files form FRM-GR-01 with the HR Business Partner.",
+      "Clause GR-3.1 requires the filing to happen within 30 days of the event."
+    ]
+  },
+  {
+    "id": "MIX-04",
+    "question_type": "mixed",
+    "query": "I forgot to swipe yesterday. How long do I have to raise FRM-AT-05, and how often can I do this?",
+    "ideal_answer": "FRM-AT-05 must be raised within 3 working days, and at most 4 regularisation requests are allowed per month.",
+    "source_files": [
+      "attendance_timekeeping.txt"
+    ],
+    "evidence": [
+      "If a swipe is missed, the employee raises form FRM-AT-05 within 3 working days. At most 4 regularisation requests are allowed per month."
+    ]
+  },
+  {
+    "id": "MIX-05",
+    "question_type": "mixed",
+    "query": "What does the company spend on moving my household goods, and which form do I use, FRM-MB-07 or FRM-MB-02?",
+    "ideal_answer": "Moving household goods is covered at actual cost up to 75,000 rupees, and relocation costs are claimed on FRM-MB-07.",
+    "source_files": [
+      "relocation_transfer.txt"
+    ],
+    "evidence": [
+      "Packing and moving of household goods: actual cost up to 75,000 rupees.",
+      "Relocation costs are claimed on form FRM-MB-07 within 60 days of joining the new location."
+    ]
+  },
+  {
+    "id": "MIX-06",
+    "question_type": "mixed",
+    "query": "I'm on an LTA and want my family with me. Which form do I need and what is paid for them?",
+    "ideal_answer": "Use form FRM-VS-04. The company pays the dependants' visa fees and one economy return flight per year.",
+    "source_files": [
+      "international_assignment.txt"
+    ],
+    "evidence": [
+      "Dependants are supported only on long term assignments, using form FRM-VS-04. The company pays their visa fees and one economy return flight per year."
+    ]
+  },
+  {
+    "id": "MIX-07",
+    "question_type": "mixed",
+    "query": "Under FAC-SEC-302, what kind of badge will my vendor get and can they move around freely?",
+    "ideal_answer": "Vendors get yellow badges and work in a fixed area.",
+    "source_files": [
+      "visitor_security.txt"
+    ],
+    "evidence": [
+      "Yellow badges are for vendors working in a fixed area."
+    ]
+  },
+  {
+    "id": "MIX-08",
+    "question_type": "mixed",
+    "query": "I need BRK access to fix something urgently. How long does it last and is it checked afterwards?",
+    "ideal_answer": "BRK break glass access is limited to 60 minutes and is reviewed the next day.",
+    "source_files": [
+      "access_management.txt"
+    ],
+    "evidence": [
+      "BRK: break glass emergency access, limited to 60 minutes and reviewed the next day."
+    ]
+  },
+  {
+    "id": "MIX-09",
+    "question_type": "mixed",
+    "query": "We are buying equipment worth 3 lakh rupees. Who approves it on PR-REQ-01 and how many quotes are needed?",
+    "ideal_answer": "The department head approves purchases from 50,001 to 5,00,000 rupees, and purchases above 1,00,000 rupees need at least three quotations.",
+    "source_files": [
+      "procurement_policy.txt"
+    ],
+    "evidence": [
+      "50,001 to 5,00,000 rupees: department head.",
+      "Purchases above 1,00,000 rupees need at least three quotations."
+    ]
+  },
+  {
+    "id": "MIX-10",
+    "question_type": "mixed",
+    "query": "I was hurt while working. What leave does WIL give me, and which form logs the accident?",
+    "ideal_answer": "WIL is paid injury leave for up to 90 days on a doctor's certificate and does not reduce sick leave. The injury is logged on form FRM-HS-01 within 24 hours.",
+    "source_files": [
+      "workplace_health_safety.txt"
+    ],
+    "evidence": [
+      "Every injury or near miss is logged on form FRM-HS-01 within 24 hours.",
+      "An employee hurt while doing company work receives paid injury leave, leave code WIL, for up to 90 days on a doctor's certificate. It does not reduce sick leave."
+    ]
+  },
+  {
+    "id": "MIX-11",
+    "question_type": "mixed",
+    "query": "I have OC-P this weekend. What do I earn per day and how quickly must I respond to an alert?",
+    "ideal_answer": "Primary on-call pays 3,000 rupees per weekend day, and an alert must be acknowledged within 15 minutes.",
+    "source_files": [
+      "shift_oncall_allowance.txt"
+    ],
+    "evidence": [
+      "Primary on-call (duty code OC-P) pays 1,500 rupees per weekday and 3,000 rupees per weekend day.",
+      "The primary person acknowledges an alert within 15 minutes."
+    ]
+  },
+  {
+    "id": "MIX-12",
+    "question_type": "mixed",
+    "query": "I'm on probation and want to resign. What notice applies, and which form is used, FRM-SEP-01?",
+    "ideal_answer": "Employees on probation give 15 days of notice, and the resignation form is FRM-SEP-01.",
+    "source_files": [
+      "exit_and_resignation.txt"
+    ],
+    "evidence": [
+      "The resignation form is FRM-SEP-01.",
+      "Employees on probation: 15 days"
+    ]
+  },
+  {
+    "id": "MIX-13",
+    "question_type": "mixed",
+    "query": "My laptop was stolen. How fast must I tell the service desk, and is it a SEC-IR-201 security incident?",
+    "ideal_answer": "A lost or stolen device must be reported to the service desk within 2 hours, and lost devices count as security incidents.",
+    "source_files": [
+      "it_device_policy.txt",
+      "security_incident_response.txt"
+    ],
+    "evidence": [
+      "Report a lost or stolen device to the service desk within 2 hours.",
+      "Phishing clicks, malware alerts, lost devices, leaked passwords and unexpected access to data are all incidents."
+    ]
+  },
+  {
+    "id": "MIX-14",
+    "question_type": "mixed",
+    "query": "How do leave codes SL and IL differ in how much paid time each gives?",
+    "ideal_answer": "SL is sick leave, with 12 paid days per year for employees. IL is intern leave, with 1 paid day for each completed month.",
+    "source_files": [
+      "leave_policy.txt",
+      "contractor_intern_policy.txt"
+    ],
+    "evidence": [
+      "Employees receive 12 days of paid sick leave per year.",
+      "The leave code for sick leave is SL.",
+      "Interns get 1 day of paid leave for each completed month, recorded with leave code IL."
+    ]
+  },
+  {
+    "id": "MIX-15",
+    "question_type": "mixed",
+    "query": "I want to do a part-time degree. How much will FRM-LD-06 get me and what do I owe the company afterwards?",
+    "ideal_answer": "Sponsorship is up to 50 percent, to a maximum of 2,00,000 rupees, with a service bond of 24 months after completion.",
+    "source_files": [
+      "learning_and_development.txt"
+    ],
+    "evidence": [
+      "can apply for up to 50 percent sponsorship, to a maximum of 2,00,000 rupees, for part-time degree programmes relevant to the business. A service bond of 24 months applies after completion.",
+      "Applications use form FRM-LD-06, and the bond is covered by clause LD-5.4."
+    ]
+  }
+]

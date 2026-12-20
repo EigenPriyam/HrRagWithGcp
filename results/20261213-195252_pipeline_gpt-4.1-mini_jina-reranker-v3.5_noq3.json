@@ -1,0 +1,178 @@
+{
+  "config": {
+    "collection": "hr_eval_c500_o60",
+    "search_type": "hybrid",
+    "top_k": 10,
+    "final_k": 5,
+    "chunk_size": 500,
+    "chunk_overlap": 60,
+    "embedding_model": "jina-embeddings-v2-base-en",
+    "reranker_model": "jina-reranker-v3.5",
+    "generator_model": "gpt-4.1-mini",
+    "judge_model": "gpt-6.1-sol",
+    "golden_set": "src_eval\\goldens\\faithfulness_answerable.json",
+    "questions": 3
+  },
+  "summary": {
+    "conceptual": {
+      "Contextual Relevancy": 0.215,
+      "Faithfulness": 1.0,
+      "Answer Relevancy": 1.0
+    },
+    "overall": {
+      "Contextual Relevancy": 0.215,
+      "Faithfulness": 1.0,
+      "Answer Relevancy": 1.0
+    }
+  },
+  "per_question": {
+    "CON-01": {
+      "question_type": "conceptual",
+      "answerable": true,
+      "query": "If I don't use up all my vacation this year, can I keep any of it?",
+      "ideal_answer": "Up to 10 unused annual leave days can be carried forward to the next year, and they expire if not used by 31 March.",
+      "answer": "You can carry forward up to 10 unused annual leave days to the next year, but any carried-forward leave not used by 31 March expires [leave_policy.txt].",
+      "context": [
+        {
+          "source": "leave_policy.txt",
+          "text": "6. Leave Encashment\nOnly annual leave can be encashed, and only at the time of separation. Encashment is calculated on basic salary: (basic salary / 30) x number of unused days. A maximum of 30 days can be encashed. The claim is raised on form FRM-LV-10 under clause LV-6.3.",
+          "retrieval_rank": 5,
+          "rerank_score": 0.1525
+        },
+        {
+          "source": "leave_policy.txt",
+          "text": "2. Annual (Earned) Leave\nEvery full-time employee is entitled to 24 days of paid annual leave per calendar year. Leave accrues at 2 days per completed month of service. Employees who join mid-year receive leave on a pro-rata basis. Annual leave is recorded with leave code AL.\nUp to 10 unused annual leave days can be carried forward to the next year. Carried-forward leave that is not used by 31 March expires.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.0758
+        },
+        {
+          "source": "international_assignment.txt",
+          "text": "Policy Category: Mobility\nPolicy Title: International Assignment and Visa Policy (HR-MB-016)\nEffective Date: 1 April 2026\n\n1. Types of Assignment\nShort term assignments (assignment code STA) last from 1 to 12 months. Long term assignments (assignment code LTA) last from 12 to 36 months. Trips shorter than one month are business travel and fall under HR-FN-008.",
+          "retrieval_rank": 8,
+          "rerank_score": -0.0865
+        },
+        {
+          "source": "leave_policy.txt",
+          "text": "4. Casual Leave\nEmployees receive 6 days of casual leave per year for urgent personal matters. A maximum of 3 casual leave days can be taken at a stretch. Casual leave cannot be combined with annual leave. Casual leave uses leave code CL.\n\n5. Public Holidays\nThe company observes 12 public holidays per year. The holiday list is published on the intranet in December for the following year. Employees may also choose 2 floating holidays from a restricted holiday list.",
+          "retrieval_rank": 3,
+          "rerank_score": -0.1236
+        },
+        {
+          "source": "it_error_codes.txt",
+          "text": "PRN-118: The print job is held in the queue. Tap your access card on any printer to release it. Held jobs are removed after 12 hours.\n\nDSK-009: Disk encryption is paused. Keep the laptop plugged in and connected to the office network until the status shows Protected.\n\nWIFI-33: The device is on the guest network. Forget that network and join AcmeSecure.\n\nSYNC-771: Cloud drive sync has stopped because a file path is longer than 260 characters. Shorten the folder names.",
+          "retrieval_rank": 4,
+          "rerank_score": -0.1492
+        }
+      ],
+      "scores": {
+        "Contextual Relevancy": 0.2,
+        "Faithfulness": 1.0,
+        "Answer Relevancy": 1.0
+      },
+      "judge_reasons": {
+        "Contextual Relevancy": "The score is 0.20 because the context directly answers the question with 'Up to 10 unused annual leave days can be carried forward to the next year' and 'Carried-forward leave that is not used by 31 March expires,' but most content is irrelevant. For example, '(basic salary / 30) x number of unused days' concerns encashment, while 'held jobs are removed after 12 hours' concerns printing rather than vacation carryover.",
+        "Faithfulness": "The score is 1.00 because the actual output is fully consistent with the retrieval context, with no contradictions. Great alignment!",
+        "Answer Relevancy": "The answer stays fully focused on whether unused vacation can carry over, with no irrelevant information. Great job!"
+      }
+    },
+    "CON-02": {
+      "question_type": "conceptual",
+      "answerable": true,
+      "query": "When do I need a doctor's note for being off ill?",
+      "ideal_answer": "A medical certificate is mandatory when sick leave is longer than 2 consecutive working days.",
+      "answer": "You need a medical certificate from a registered practitioner if your sick leave exceeds 2 consecutive working days, and you must upload it with form FRM-LV-02 [leave_policy.txt].",
+      "context": [
+        {
+          "source": "leave_policy.txt",
+          "text": "3. Sick Leave\nEmployees receive 12 days of paid sick leave per year. Sick leave cannot be carried forward and cannot be encashed. The leave code for sick leave is SL.\nA medical certificate from a registered practitioner is mandatory if sick leave exceeds 2 consecutive working days. Upload it with form FRM-LV-02.\nEmployees must inform their manager before 10:00 AM on the first day of absence.",
+          "retrieval_rank": 2,
+          "rerank_score": 0.257
+        },
+        {
+          "source": "workplace_health_safety.txt",
+          "text": "5. Ergonomics\nEmployees can request an ergonomic assessment using form FRM-HS-08. Recommended chairs or keyboards are supplied within 15 working days.\n\n6. Work Related Injury Leave\nAn employee hurt while doing company work receives paid injury leave, leave code WIL, for up to 90 days on a doctor's certificate. It does not reduce sick leave.\n\n7. Pandemic and Illness\nAnyone with a contagious illness must stay home. Managers cannot insist on office attendance in that case.",
+          "retrieval_rank": 1,
+          "rerank_score": -0.0622
+        },
+        {
+          "source": "attendance_timekeeping.txt",
+          "text": "6. Unreported Absence\nAbsence without any intimation is recorded as LOP (loss of pay). If an employee is absent without intimation for 8 consecutive working days, it is treated as job abandonment under clause AT-6.1, and a notice is sent to the registered address.\n\n7. Manager Responsibilities\nManagers approve attendance by the 25th of each month. Records not approved by then are carried into the following payroll run.",
+          "retrieval_rank": 6,
+          "rerank_score": -0.1203
+        },
+        {
+          "source": "attendance_timekeeping.txt",
+          "text": "8. Exceptions\nEmployees with medical or caregiving needs can request flexible start times between 7:30 AM and 11:00 AM using form FRM-AT-09. Approval is valid for 6 months and then reviewed.",
+          "retrieval_rank": 4,
+          "rerank_score": -0.136
+        },
+        {
+          "source": "software_release_process.txt",
+          "text": "7. Freeze Periods\nNo normal changes are deployed between 20 December and 2 January.\n\n8. Documentation\nRelease notes are published within 1 working day.\n\n9. Feature Flags\nFlags older than 90 days must be removed.",
+          "retrieval_rank": 3,
+          "rerank_score": -0.1602
+        }
+      ],
+      "scores": {
+        "Contextual Relevancy": 0.21052631578947367,
+        "Faithfulness": 1.0,
+        "Answer Relevancy": 1.0
+      },
+      "judge_reasons": {
+        "Contextual Relevancy": "The score is 0.21 because the context directly answers that a medical certificate is mandatory if sick leave 'exceeds 2 consecutive working days' and says to 'Upload the medical certificate with form FRM-LV-02,' but most content is unrelated. Details such as '12 days of paid sick leave per year,' ergonomic assessments, and 'Release notes are published within 1 working day' do not explain when a doctor's note is required.",
+        "Faithfulness": "The score is 1.00 because the actual output fully aligns with the retrieval context, with no contradictions. Great consistency!",
+        "Answer Relevancy": "The answer earns a perfect score of 1.00 by staying focused on when a doctor’s note is needed for illness-related absence, with no irrelevant statements. Nicely focused!"
+      }
+    },
+    "CON-03": {
+      "question_type": "conceptual",
+      "answerable": true,
+      "query": "How much time off does a new mother get for her first baby?",
+      "ideal_answer": "A new mother with at least 80 days of service gets 26 weeks of paid maternity leave for the first two children.",
+      "answer": "A new mother who has completed at least 80 days of service is eligible for 26 weeks of paid maternity leave for her first child. Leave may begin up to 8 weeks before the expected date of delivery [maternity_paternity_leave.txt].",
+      "context": [
+        {
+          "source": "maternity_paternity_leave.txt",
+          "text": "1. Maternity Leave\nFemale employees who have completed at least 80 days of service are eligible for 26 weeks of paid maternity leave for the first two children. For a third child, maternity leave is 12 weeks. This leave has leave code ML.\nLeave may begin up to 8 weeks before the expected date of delivery. Employees must submit a medical certificate and notify HR at least 8 weeks before the planned start date. The notification form is FRM-ML-03.",
+          "retrieval_rank": 3,
+          "rerank_score": 0.2164
+        },
+        {
+          "source": "maternity_paternity_leave.txt",
+          "text": "4. Nursing Breaks and Return to Work\nAfter returning, mothers are entitled to two nursing breaks of 20 minutes each per day until the child is 15 months old.\nEmployees may request a phased return: 3 days a week in office for the first 4 weeks after maternity leave, without loss of pay.\n\n5. Creche Facility\nThe company reimburses up to 8,000 rupees per month towards creche expenses for children up to 4 years of age. Receipts must be submitted monthly. Creche claims go on form FRM-CR-06.",
+          "retrieval_rank": 1,
+          "rerank_score": 0.1996
+        },
+        {
+          "source": "maternity_paternity_leave.txt",
+          "text": "3. Adoption Leave\nEmployees adopting a child below 3 years of age are entitled to 12 weeks of paid adoption leave, regardless of gender, starting from the date the child is handed over. Adoption leave has leave code ADL, form FRM-AD-05.",
+          "retrieval_rank": 5,
+          "rerank_score": -0.0931
+        },
+        {
+          "source": "maternity_paternity_leave.txt",
+          "text": "2. Paternity Leave\nMale employees with at least 6 months of service are entitled to 10 working days of paid paternity leave. It must be taken within 3 months of the child's birth and can be split into two blocks. Paternity leave has leave code PL and is applied for on form FRM-PL-04.",
+          "retrieval_rank": 7,
+          "rerank_score": -0.1163
+        },
+        {
+          "source": "benefits_and_insurance.txt",
+          "text": "Pre-existing conditions are covered from day one. Maternity expenses are covered up to 75,000 rupees for normal delivery and 1,00,000 rupees for caesarean delivery.",
+          "retrieval_rank": 10,
+          "rerank_score": -0.1462
+        }
+      ],
+      "scores": {
+        "Contextual Relevancy": 0.23529411764705882,
+        "Faithfulness": 1.0,
+        "Answer Relevancy": 1.0
+      },
+      "judge_reasons": {
+        "Contextual Relevancy": "The score is 0.24 because the context directly answers with '26 weeks of paid maternity leave for the first two children' after 'at least 80 days of service' and notes leave may begin 'up to 8 weeks before' delivery. However, much of it concerns unrelated details, such as 'leave code ML,' 'up to 8,000 rupees per month towards creche expenses,' adoption, paternity leave, and insurance coverage.",
+        "Faithfulness": "The score is 1.00 because the actual output is fully consistent with the retrieval context, with no contradictions. Great alignment!",
+        "Answer Relevancy": "The response earns a perfect score of 1.00 by staying focused on the time off available to a new mother for her first baby, with no irrelevant statements. Great focus!"
+      }
+    }
+  },
+  "errors": []
+}

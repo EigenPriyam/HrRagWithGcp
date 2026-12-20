@@ -1,0 +1,29 @@
+Category: IT Security
+Document Title: Information Security Incident Response (SEC-IR-201)
+
+1. What Is an Incident
+Phishing clicks, malware alerts, lost devices, leaked passwords and unexpected access to data are all incidents.
+
+2. How to Report
+Email soc@acme-example.com or call the security hotline on extension 9111. Use the Report Phish button for suspicious mail.
+
+3. Severity Levels
+- SEV-1: active breach or customer data exposed. Response starts within 15 minutes and leadership is told within 1 hour.
+- SEV-2: confirmed compromise of one system or account. Response starts within 1 hour.
+- SEV-3: suspicious activity without confirmed harm. Response within 8 hours.
+- SEV-4: policy violation with no security impact. Reviewed within 5 working days.
+
+4. Containment
+Disconnect the affected machine from the network but do not switch it off, because memory holds evidence.
+
+5. Roles
+The Incident Commander runs the response. The Scribe keeps the timeline. The Communications Lead is the only person who speaks to customers.
+
+6. Review
+A blameless post-incident review is written within 5 working days for SEV-1 and SEV-2, using template SEC-TPL-07.
+
+7. Password Rules
+Passwords must be at least 14 characters. They are changed only when compromise is suspected, not on a fixed schedule.
+
+8. Training
+Security awareness training is repeated every 12 months, and simulated phishing tests run every quarter.

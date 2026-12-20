@@ -1,0 +1,28 @@
+Category: Engineering
+Document Title: Backup and Disaster Recovery Plan (ENG-DR-502)
+
+1. Objectives
+Each system belongs to a recovery tier that sets how fast it must come back and how much data may be lost.
+
+2. Tiers
+- Tier T0: customer facing services. Recovery time 1 hour, maximum data loss 5 minutes.
+- Tier T1: internal business systems such as payroll. Recovery time 8 hours, maximum data loss 1 hour.
+- Tier T2: everything else. Recovery time 72 hours, maximum data loss 24 hours.
+
+3. Backup Schedule
+Databases are backed up in full every night and incrementally every 15 minutes. Daily backups are kept for 35 days and monthly backups for 1 year.
+
+4. Location
+A second copy of every backup is stored in a different cloud region and cannot be changed or deleted for 30 days.
+
+5. Restore Testing
+T0 restores are tested every month, T1 every quarter and T2 once a year.
+
+6. Declaring a Disaster
+Only the Chief Technology Officer or a named deputy can declare a disaster and invoke runbook ENG-RB-20.
+
+7. Communication
+The status page is updated every 30 minutes during a recovery.
+
+8. Exercises
+A full failover exercise is run twice a year.

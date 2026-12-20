@@ -1,0 +1,27 @@
+Policy Category: Attendance
+Policy Title: Attendance and Timekeeping Policy (HR-AT-014)
+Effective Date: 1 January 2026
+
+1. Working Hours
+The standard working week is 40 hours, Monday to Friday. A full working day is 8 hours, excluding a 45 minute lunch break.
+
+2. Recording Attendance
+Employees swipe their access card when entering and leaving the office. On remote days, they check in through the TimeTrack app. The attendance code WFO marks an office day, WFH marks a home day, and OD marks on-duty work at a client site.
+
+3. Late Arrival
+Arriving after 10:30 AM counts as a late mark. Three late marks in one calendar month lead to deduction of half a day of casual leave under clause AT-3.4.
+
+4. Missed Punch and Regularisation
+If a swipe is missed, the employee raises form FRM-AT-05 within 3 working days. At most 4 regularisation requests are allowed per month.
+
+5. Half Day
+Working at least 4 hours but less than 6 hours is recorded as a half day, with attendance code HD.
+
+6. Unreported Absence
+Absence without any intimation is recorded as LOP (loss of pay). If an employee is absent without intimation for 8 consecutive working days, it is treated as job abandonment under clause AT-6.1, and a notice is sent to the registered address.
+
+7. Manager Responsibilities
+Managers approve attendance by the 25th of each month. Records not approved by then are carried into the following payroll run.
+
+8. Exceptions
+Employees with medical or caregiving needs can request flexible start times between 7:30 AM and 11:00 AM using form FRM-AT-09. Approval is valid for 6 months and then reviewed.

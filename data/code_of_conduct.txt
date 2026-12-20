@@ -1,0 +1,34 @@
+Policy Category: Conduct
+Policy Title: Employee Code of Conduct (HR-CD-004)
+Effective Date: 1 January 2026
+
+1. Purpose
+This code sets out the standards of behaviour expected from every employee, contractor and intern of Acme Technologies.
+
+2. Professional Behaviour
+Employees must treat colleagues, customers and partners with respect. Discrimination based on gender, religion, caste, race, age, disability, sexual orientation or marital status is strictly prohibited.
+The standard dress code is business casual. Formal attire is required when meeting clients. Casual dress is allowed on Fridays.
+
+3. Conflict of Interest
+Employees must disclose any outside business interest, directorship or financial stake in a supplier, competitor or customer to HR within 15 days. The disclosure form is FRM-COI-01. Working for a competitor, even part-time, is not permitted.
+
+4. Gifts and Hospitality
+Employees may not accept gifts worth more than 2,500 rupees from vendors or clients. Any gift above this limit must be reported to the Compliance team within 7 days. Cash or cash equivalents must never be accepted. Gifts are declared on form FRM-GFT-02 under clause CD-4.2.
+
+5. Confidentiality
+Employees must not disclose confidential business information, source code, customer data or financial results to anyone outside the company. This obligation continues for 2 years after leaving the company. Clause CD-5.3 covers this obligation.
+
+6. Use of Company Assets
+Company laptops, email and internet are for business use. Limited personal use is allowed if it does not affect work or break any law. Company systems may be monitored for security purposes.
+
+7. Social Media
+Employees must not speak on behalf of the company on social media unless authorised by the Communications team. Posting confidential or defamatory content about the company or colleagues is a violation.
+
+8. Substance Use
+Working under the influence of alcohol or illegal drugs, and possession of illegal substances on company premises, is prohibited.
+
+9. Reporting Violations
+Concerns can be reported to the Ethics Helpline at ethics@acme-example.com or through the anonymous web form. The web form issues a case number starting with ETH. Retaliation against anyone who reports in good faith is prohibited.
+
+10. Disciplinary Action
+Violations may lead to a verbal warning, written warning, suspension without pay, or termination, depending on severity.

@@ -1,0 +1,31 @@
+Category: Procurement
+Document Title: Purchasing and Vendor Management Policy (FIN-PR-401)
+
+1. When This Applies
+Use this process for any purchase of goods or services made on behalf of the company. Travel bookings follow the travel policy instead.
+
+2. Purchase Request
+Every purchase starts with form PR-REQ-01. A purchase order number beginning with PO must be issued before the vendor starts work.
+
+3. Approval Limits
+- Up to 50,000 rupees: department manager.
+- 50,001 to 5,00,000 rupees: department head.
+- Above 5,00,000 rupees: Chief Financial Officer.
+
+4. Quotations
+Purchases above 1,00,000 rupees need at least three quotations. A single source purchase needs a justification on form PR-SS-02.
+
+5. Vendor Onboarding
+New vendors submit tax registration, bank proof and a signed code of conduct on form VND-01. Onboarding takes 7 working days.
+
+6. Invoices
+Vendors send invoices to ap@acme-example.com quoting the PO number. Payment terms are 45 days from a valid invoice.
+
+7. Receiving Goods
+The requester confirms delivery by raising a goods receipt note, code GRN, within 3 working days.
+
+8. Splitting Orders
+Splitting one purchase into several to stay under an approval limit is prohibited.
+
+9. Vendor Review
+Critical vendors are reviewed every year for performance, security and financial health.

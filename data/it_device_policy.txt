@@ -1,0 +1,29 @@
+Category: IT Support
+Document Title: Laptop and Device Policy (IT-POL-102)
+
+1. Standard Devices
+New joiners receive laptop model L14 for business roles or P16 for engineering roles. Designers may request the M3 workstation.
+
+2. Refresh Cycle
+Laptops are replaced every 4 years. Early replacement needs a ticket of type REQ-HW with a diagnosis from the service desk.
+
+3. Monitors and Accessories
+One external monitor, a headset and a mouse can be requested from stores on form ITF-ACC-02.
+
+4. Loss or Theft
+Report a lost or stolen device to the service desk within 2 hours. The device is wiped remotely. A police report is needed for stolen equipment.
+
+5. Damage
+Accidental damage is repaired at no cost the first time in a 2 year period. Repeated damage may be charged at up to 10,000 rupees.
+
+6. Personal Phones
+Personal phones can access mail and chat only after enrolling in device management. The company can wipe the work profile but cannot see personal photos or messages.
+
+7. Software Installation
+Employees do not have administrator rights. Temporary admin access is requested with ticket type REQ-ADM and lasts 4 hours.
+
+8. USB Storage
+USB storage devices are blocked by default. An exception is valid for 14 days.
+
+9. Return
+Devices are returned to the IT stores counter, which issues receipt ITF-RET-01.
